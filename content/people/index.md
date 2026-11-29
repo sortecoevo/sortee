@@ -604,9 +604,8 @@ Rachel Turba (she/her) *Pontifical Catholic University of Rio Grande do Sul, Bra
 
 The purpose of the SAB is to provide senior counsel and advice to SORTEE
 leadership (Officers, Directors, and Chairs), and to facilitate
-strategic connections with related organizations and individuals. The
-Terms of Reference for the Senior Advisory Board can be found
-[here](https://docs.google.com/document/d/1vCXOde3pGuBl6CJC3LQQ7mehboeb_2SSF-ABTuXxd0M/).
+strategic connections with related organizations and individuals. Read
+the [Terms of Reference for the Senior Advisory Board](https://docs.google.com/document/d/1vCXOde3pGuBl6CJC3LQQ7mehboeb_2SSF-ABTuXxd0M/).
 
 Current members are:
 

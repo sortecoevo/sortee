@@ -25,7 +25,7 @@ Final post about the SORTEE 2025 conference! This week, we—the conference comm
 ### Rally support for Open Science in Ecology & Evolution
 Everyone can promote SORTEE! During this conference hackathon, Natalie van Dis, Charlotte Récapet, and Losia Lagisz from the Member Engagement Committee led three creative activities to spread the word about SORTEE to a wide and diverse audience. Participants shared emails and messages on social media, with a particular focus on reaching underrepresented and marginalised groups on LinkedIn. Then, they brainstormed in breakout rooms how to pitch SORTEE. 
 
-➡️ Want to help promote SORTEE? You can dive into the hackathon activities by finding the hackathon slides and the templates (for emails and social media messages) on OSF [here](https://osf.io/f8e6c/), next to the hackathon output on how to pitch SORTEE to others. Also check out the LinkedIn video tutorial below. 
+➡️ Want to help promote SORTEE? You can dive into the hackathon activities by finding the [hackathon slides and templates on OSF](https://osf.io/f8e6c/) (for emails and social media messages), next to the hackathon output on how to pitch SORTEE to others. Also check out the LinkedIn video tutorial below. 
 
 <div align=”center”><iframe width="560" height="315" src="https://www.youtube.com/embed/Twa97HfiUdI?si=bvSzVUR1saZYILS0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
@@ -80,7 +80,7 @@ Have you ever wondered what happens when different researchers analyse the same 
 &nbsp;
 
 
-➡️ Does the heterogeneity of scientific results keep you up at night? Find some answers in the unconference slides at <https://osf.io/kre8g/> and in Ulrich and Wolfgang’s preprint [here](https://www.biorxiv.org/content/10.1101/2025.08.05.668631v1.full). 
+➡️ Does the heterogeneity of scientific results keep you up at night? Find some answers in the unconference slides at <https://osf.io/kre8g/> and in [Ulrich and Wolfgang’s preprint](https://www.biorxiv.org/content/10.1101/2025.08.05.668631v1.full). 
 
 ### Establishing guidelines for preregistration in macroecology and macroevolution
 Can pre-registration really work in macroecology and macroevolution? Preregistration is the process of recording your study’s design and analysis plan before you begin, helping to address many issues behind the reproducibility crisis. With massive datasets and unpredictable analyses, these fields push the limits of pre-registration. In small breakout groups or all together, the session facilitators (Joseph Tobias, Bethany Allen, Alex Pigot, Will Pearse) and attendees discussed the challenges, opportunities, and guidelines for preregistration and related open research practices in these large-scale, non-experimental fields.

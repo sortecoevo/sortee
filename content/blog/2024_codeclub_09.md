@@ -58,7 +58,7 @@ A network of local meeting coordinators would also provide the opportunity for m
 &nbsp;
 
 ## What's next
-The next Code Club meeting will be at [the SORTEE conference!](https://www.sortee.org/upcoming/) Come join us for a **Hackathon on Wednesday 16 at 7-9h UTC +00:00** (sign up for the conference [here](https://events.humanitix.com/sortee-conference-2024)). We will write a Code Standard: an accessible and easy way to implement ORT practices in your own coding by example. The "perfect" ORT codes we will produce will be made openly available on Github, listing all the people who contributed during the Hackathon.
+The next Code Club meeting will be at [the SORTEE conference!](https://www.sortee.org/upcoming/) Come join us for a **Hackathon on Wednesday 16 at 7-9h UTC +00:00** ([sign up for the conference](https://events.humanitix.com/sortee-conference-2024)). We will write a Code Standard: an accessible and easy way to implement ORT practices in your own coding by example. The "perfect" ORT codes we will produce will be made openly available on Github, listing all the people who contributed during the Hackathon.
 
 You can check the [Code Club schedule here](https://docs.google.com/spreadsheets/d/1rOOOE7ghPduwtFftG0DJJf0DXVigAdcmQ0xdEwbKQXo/edit?usp=sharing) for upcoming meetings. To receive calendar invites in your local time zone, [sign up here](https://forms.gle/yKrEm6xAKZtom5kt7).    
 

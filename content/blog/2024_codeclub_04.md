@@ -31,7 +31,7 @@ Stefan, Joey and Freddy have experience with data and code reviewing through the
 
 We learnt about the 4 R’s (Reported, Run, Reliable, Reproducible) in [an earlier Code Club session](https://www.sortee.org/blog/2024/03/06/2024_code_club_kickoff/). Stefan, Joey and Freddy developed a code review checklist consisting of 17 questions that operationalize the 4R’s, making them more concrete.    
 
-Through an interactive demo, we learnt how to use this checklist for code review, highlighting some common code mistakes as well as tips to improve our own code. You can view the checklist and all the workshop material we used [here](https://osf.io/kncw6/).    
+Through an interactive demo, we learnt how to use this checklist for code review, highlighting some common code mistakes as well as tips to improve our own code. You can view [the checklist and all the workshop material we used](https://osf.io/kncw6/) on OSF.    
 
 We first went through questions related to the 4 R’s. For example, in the paper used for the demo, all the analysis steps reported in the methods were found back in the code, but not vice versa. A big plus was that one could reproduce the manuscript Figures with the provided code, which is often not included. However, there was still some package versioning missing (Reproducibility). The code was also not consistently commented throughout, for example making it hard to judge whether code errors were taken into account or if these errors indicated mistakes in the analysis (Reliability).   
 

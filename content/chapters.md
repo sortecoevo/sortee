@@ -19,7 +19,7 @@ The Canada Chapter will potentially include virtual and in-person activities, su
 
 If you are based in Canada (or closely connected to the Canadian EcoEvo community) and are interested in getting involved, we would love to hear from you!
 
-Please fill in the Expression of Interest form by clicking [here](https://forms.gle/J9xEwP4M832fDvrKA).
+Please fill in the [Expression of Interest form](https://forms.gle/J9xEwP4M832fDvrKA).
 
 ## Brasil Chapter
 
@@ -31,4 +31,4 @@ Como se juntar: participe do novo canal do Slack se tornando membro do SORTEE se
 **Join the #brazil-chapter Slack channel**
 In an effort to grow SORTEE’s grass-roots movement, this year we are trying something new and have started our first local chapter. This will be an exercise to increase the SORTEE conversation at a local scale, understanding local challenges, and leveraging what is already working well. We are starting with Brazil, so if you are Brazilian or sympathize with the cause: Come to #brazil-chapter!
 
-How to join: come to the new Slack channel by joining SORTEE following [this link](https://www.sortee.org/join/), or if you are already a member with access to Slack go to Add channels’ -> ‘browse channels’, then type ‘#brazil-chapter’ and click ‘Join’.
+How to join: come to the new Slack channel by [joining SORTEE](https://www.sortee.org/join/), or if you are already a member with access to Slack go to Add channels’ -> ‘browse channels’, then type ‘#brazil-chapter’ and click ‘Join’.

@@ -15,7 +15,7 @@ If you missed it or want to go back to conference slides, please visit our [conf
 
 We'd like to thank all of the fantastic participants, plenary speakers, and facilitators who brought their ideas and great content to the #SORTEE2026 Conference. Thank you so much for your participation and we hope to see you at the #SORTEE2027 Conference!
 
-To stay in touch, join the mailing list and receive conference updates by clicking [here](https://sortee-conference.myflodesk.com/). To have an idea of what a SORTEE conference looks like, check the section below "About SORTEE conferences".
+To stay in touch, join the [conference mailing list](https://sortee-conference.myflodesk.com/) to receive updates. To have an idea of what a SORTEE conference looks like, check the section below "About SORTEE conferences".
 
 The conference is FREE for SORTEE members, and becoming a member can be free too!
 
@@ -23,7 +23,7 @@ The conference is FREE for SORTEE members, and becoming a member can be free too
 
 ------------------------------------------------------------------------
 
-To join the SORTEE mailing list and receive conference updates, click [here](https://sortee-conference.myflodesk.com/). We send a maximum of 8 emails a year.
+Join the [conference mailing list](https://sortee-conference.myflodesk.com/) to receive conference updates. We send a maximum of 8 emails a year.
 
 <!-- % DO NOT REMOVE ANYTHING BELOW THIS LINE UNLESS SPECIFICALLY ASKED BY THE CONFERENCE COMMITTEE
 % These two paragraphs are permanent SORTEE conference information and should not be removed -->

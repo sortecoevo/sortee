@@ -23,7 +23,7 @@ We started with a fun icebreaker:
 
 The session covered simple strategies to make code easier to rerun, share, and understand. We discussed how tools like R Projects, the “renv” package, and Rig can help us track package versions, organise our folders, and manage different R versions across systems. The focus wasn’t on doing everything perfectly but on building good habits that can make our work more reliable in the long run.
 
-You can find the slides with clickable links to all tools and resources [here](https://cecibaldoni.quarto.pub/introduction-to-reproducible-coding-environment/#/title-slide)!
+[The slides for this session](https://cecibaldoni.quarto.pub/introduction-to-reproducible-coding-environment/#/title-slide) include clickable links to all tools and resources!
 
 **Take-home messages:**
 1. R Projects are a great place to start

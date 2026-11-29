@@ -98,7 +98,7 @@ Failure is part of science, so why not celebrate it? During this workshop, the g
 
 Participants played, laughed, and even shared ideas for adapting the games to ecology and evolution. Megan also described her experience organising “Fuckup Nights", an event where scientists shared their biggest failure stories. The event was unfortunately canceled due to Covid and switched to an online format. The final stories are shared on YouTube at <https://www.youtube.com/@greatscientistsgreatfailur9496>.
 
-➡️ All games are described in [Megan’s article](https://www.eneuro.org/content/12/3/ENEURO.0524-24.2024) and access the ‘Great Scientists, Great Failures’ stories [here](https://www.youtube.com/@greatscientistsgreatfailur9496).
+➡️ All games are described in [Megan’s article](https://www.eneuro.org/content/12/3/ENEURO.0524-24.2024) and access the [‘Great Scientists, Great Failures’ stories on YouTube](https://www.youtube.com/@greatscientistsgreatfailur9496).
 Don’t hesitate to contact Megan for any questions by direct message on the SORTEE Slack or by email to conference@sortee.org (we will put you in contact).   
 
 

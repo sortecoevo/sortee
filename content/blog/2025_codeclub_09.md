@@ -26,9 +26,9 @@ From there, we introduced GitHub as a platform for backing up research projects 
 
 Throughout the session, we demonstrated practical examples of creating repositories, committing changes, and pushing projects to GitHub. These hands-on activities built confidence in using Git and showed how version control can integrate seamlessly into day-to-day research.
 
-Click [here](https://cecibaldoni.quarto.pub/version-control/#/title-slide) to take a look at the supporting slides for this Code Club session!
+Take a look at the [supporting slides for this Code Club session](https://cecibaldoni.quarto.pub/version-control/#/title-slide)!
 
-As a reminder, there will be no Code Club meeting next month, since SORTEE annual conference will be running. We will host an event titled "How to start your own Code Club". You can find the full schedule of conference events [here](https://conf-sortee.shinyapps.io/program-app/), and more information about the conference [here](https://sortee.org/upcoming/). 
+As a reminder, there will be no Code Club meeting next month, since SORTEE annual conference will be running. We will host an event titled "How to start your own Code Club". You can find the [full schedule of conference events](https://conf-sortee.shinyapps.io/program-app/) and [more information about the conference](https://sortee.org/upcoming/). 
 
 **What's next?**
 

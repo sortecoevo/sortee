@@ -14,9 +14,9 @@ SORTEE members organise workshops and webinars. Details will be announced to SOR
 
 ## Solicitation   
 
-To **propose a workshop or webinar**, please [click here](https://forms.gle/m1x5HbQMtgbrtctP7).
+To propose a workshop or webinar, please fill in the [workshop proposal form](https://forms.gle/m1x5HbQMtgbrtctP7).
 
-To **request** a workshop or webinar on a particular topic, please [click here](https://forms.gle/2F8n2L7LnXFg1E6M9).
+To request a workshop or webinar on a particular topic, please fill in the [workshop request form](https://forms.gle/2F8n2L7LnXFg1E6M9).
 
 &nbsp;
 
@@ -389,7 +389,7 @@ During this workshop, you will learn how you can contribute different types of d
 
 You will also discover how you can use GBIF mediated data in your own research and projects. Filtering data from GBIF allows users to generate fit-for-purpose datasets that can then be used for different types of analyses, such as ecological niche modeling and species distributions.  
 
-**Materials:** [here](https://docs.google.com/presentation/d/18xkf76c1b9zV4fwblZ0-0V6Xx2EiB2wUI1E1nerPQ50/edit?usp=share_link)  
+**Materials:** [GBIF workshop slides](https://docs.google.com/presentation/d/18xkf76c1b9zV4fwblZ0-0V6Xx2EiB2wUI1E1nerPQ50/edit?usp=share_link)  
 
 &nbsp;  
 
@@ -407,7 +407,7 @@ Objective 2: Find OER resources, with a focus on open textbooks, of relevance to
 Objective 3: Learn the basics of using Libretexts to remix OER and create content fine-tuned to your courses.   
 Objective 4: Learn how to use Hypothesis.io for community commenting on OER.   
 
-**Materials:** [here](https://drive.google.com/drive/folders/1e-hFp3f8x9FjjG7zgDsFcvLAEnWaBJqk)
+**Materials:** [Open Educational Resources workshop materials](https://drive.google.com/drive/folders/1e-hFp3f8x9FjjG7zgDsFcvLAEnWaBJqk)
 
 &nbsp;  
 
@@ -458,7 +458,7 @@ Objective 4: Learn how to use Hypothesis.io for community commenting on OER.
    Objective 1: Understand Markdown and how it can be applied to generate visually appealing materials.   
    Objective 2: Build Markdown files with multiple content types (text, plots, images, etc).  
    Objective 3: Explore Markdown applications to various use cases.   
-**Workshop materials:** [here](https://github.com/afredston/markdown-sortee)   
+**Workshop materials:** [markdown-sortee repository on GitHub](https://github.com/afredston/markdown-sortee)   
 
 &nbsp;
 
