@@ -187,6 +187,15 @@ a:focus {
     background-color: #3f734b;
   }
 }
+/* Top-bar social icons: #999 is 2.8:1 on white; icons need at least 3:1 */
+#top .social a {
+  color: #767676;
+}
+#top .social a:hover,
+#top .social a:focus {
+  color: #ffffff;
+  background: #3f734b;
+}
 /* The copyright bar is dark, so the original lighter green passes there */
 #copyright a {
   color: #6aae7a;
