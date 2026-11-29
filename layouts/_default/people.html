@@ -5,9 +5,13 @@
 
 <body>
 
+  {{ partial "skip_link.html" . }}
+
   <div id="all">
 
     {{ partial "nav.html" . }}
+
+    <main id="main-content" tabindex="-1">
 
     {{ partial "breadcrumbs.html" . }}
 
@@ -50,6 +54,7 @@
       <!-- /.container -->
     </div>
     <!-- /#content -->
+    </main>
 
     {{ partial "footer.html" . }}
 

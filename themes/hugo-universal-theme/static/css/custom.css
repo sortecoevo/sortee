@@ -109,3 +109,87 @@ table th {
   font-size: 18px;
   line-height: 1.5;
 }
+
+/* ACCESSIBILITY */
+/* Skip link: hidden until focused with the keyboard */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 10000;
+  padding: 10px 16px;
+  background: #ffffff;
+  color: #3f734b;
+  font-weight: 700;
+  border: 2px solid #3f734b;
+}
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+}
+#main-content:focus {
+  outline: none;
+}
+
+/* Darker green (#3f734b, 5.6:1 on white) for text and for backgrounds behind
+   white text; the theme's #6aae7a is only 2.6:1. Decorative uses keep #6aae7a. */
+a,
+.text-primary,
+.btn-template-main,
+.btn-template-main.disabled,
+.btn-template-main[disabled],
+.panel.sidebar-menu ul.tag-cloud li a,
+.panel.sidebar-menu ul.tag-cloud li a:hover,
+.navbar ul.dropdown-menu li a:hover,
+.navbar .yamm-content ul li a:hover,
+#blog-listing-medium .post h2 a:hover,
+#blog-listing-medium .post .date-comments a:hover {
+  color: #3f734b;
+}
+a:hover,
+a:focus {
+  color: #2d5436;
+}
+.btn-template-main,
+.panel.sidebar-menu ul.tag-cloud li a:hover {
+  border-color: #3f734b;
+}
+.btn-template-main:hover,
+.btn-template-main:focus,
+.btn-template-main:active,
+.btn-template-main.active,
+.btn-template-primary,
+.pager li > a:hover,
+.pager li > a:focus,
+.panel.sidebar-menu ul.tag-cloud li.active a,
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus,
+.navbar-default .navbar-nav > .open > a,
+.navbar-default .navbar-nav > .open > a:hover,
+.navbar-default .navbar-nav > .open > a:focus {
+  background-color: #3f734b;
+  border-color: #3f734b;
+  color: #ffffff;
+}
+@media (max-width: 767px) {
+  .navbar-default .navbar-nav .open .dropdown-menu > li > a:hover,
+  .navbar-default .navbar-nav .open .dropdown-menu > li > a:focus {
+    color: #3f734b;
+  }
+  .navbar-default .navbar-nav .open .dropdown-menu > .active > a,
+  .navbar-default .navbar-nav .open .dropdown-menu > .active > a:hover,
+  .navbar-default .navbar-nav .open .dropdown-menu > .active > a:focus {
+    background-color: #3f734b;
+  }
+}
+/* The copyright bar is dark, so the original lighter green passes there */
+#copyright a {
+  color: #6aae7a;
+}
+
+/* Underline links in body text so they aren't distinguished by colour alone */
+#post-content a:not(.btn),
+#blog-listing-medium .intro a {
+  text-decoration: underline;
+}

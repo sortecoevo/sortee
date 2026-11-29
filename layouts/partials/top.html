@@ -9,7 +9,7 @@
         <div class="col-xs-7">
           <div class="social">
             {{ range .Site.Menus.topbar.ByWeight }}
-            <a rel="me" href="{{ .URL }}" target="_blank" style="opacity: 1;">{{ .Pre }}</a>
+            <a rel="me" href="{{ .URL }}" target="_blank" style="opacity: 1;" aria-label="{{ .Name }}">{{ .Pre }}</a>
             {{ end }}
           </div>
         </div>
