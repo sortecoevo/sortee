@@ -17,7 +17,7 @@ banner: img/SORTEE_conference_logo.png
 
 Last week, we – the conference committee – shared with you some insights about the SORTEE 2025 conference, along with our personal take on our 24-hour event ([read the blog post](https://sortee.org/blog/2025/11/12/2025_highlights_from_the_sortee_conference/)). This time, we wanted to talk about the variety of sessions we had and what they entailed. Happy reading!
 
-# Plenary talks
+## Plenary talks
 At the SORTEE 2025 conference, we hosted two plenary talks, each 40 minutes long followed by 20 minutes of questions.
 
 The first invited speaker, Dr. Israel Borokini, is an Assistant Professor of Ecology at Montana State University, USA, whose research combines deep field knowledge of African ecosystems with cutting-edge approaches in plant ecology and evolution. Dr. Borokini studied in Nigeria and then completed his PhD in the USA, connecting two perspectives of research together. He is also a fellow in the United Nations' Intergovernmental Science-Policy Platform as well as member of The Scientific Advisory Council in Public Library of Science (PLOS). 
@@ -45,7 +45,7 @@ Interested in learning more about self-correction and how can we make science mo
 
 ---
 
-# Introductions to open science 
+## Introductions to open science 
 Start small, plan early, don’t worry about making mistakes, and connect with the open-science community for support! These were the take-home message in the two introductory sessions on open science led by Saoirse Kelleher and Kaija Gahm from the SORTEE Education and Outreach Committee and held in two different time zones. They covered key topics such as data and code sharing, preprints, and preregistrations, explaining not just *what* they are, but also *why* they matter and *how* to get started.
 
 {{< centered-figure src="/img/Conf2025_introduction-to-open-science_main-messages.png" width="700px" alt="Main messages for starting your open science journey">}} 
@@ -60,7 +60,7 @@ Start small, plan early, don’t worry about making mistakes, and connect with t
 ---
 
 
-# Introduction and closing remarks
+## Introduction and closing remarks
 Our current SORTEE president, Ed Ivimey-Cook, kicked off the conference with a short 15-minute welcome message. He outlined the conference structure, explained what SORTEE is all about, how it is organised, and reminded that it is run entirely by volunteers. Ed also invited everyone to join the society and think about volunteering for the 2026 committees.
 
 
@@ -74,13 +74,13 @@ If you missed it, recordings are available on our [Youtube channel](https://www.
 
 
 ---
-# Workshops
-## Using and extending data standards in wildlife disease ecology
+## Workshops
+### Using and extending data standards in wildlife disease ecology
 Did you know some data types have their own sharing ways? Collin Schwantes discussed data standards and data reuse challenges using disease ecology as an example. He reviewed how to implement wildlife disease standards in R, along with associated R packages.
 
 ➡️ Collin has kindly shared all the materials so you can carry out the workshop on your own at <https://osf.io/kvb36/>. 
 
-## SORTEE Research Collaborations – What, Why, and How?
+### SORTEE Research Collaborations – What, Why, and How?
 What makes a scientific collaboration successful and enjoyable? That’s the question Malgorzata (Losia) Lagisz tackled in her session. As Losia highlighted, collaborations can be challenging, take time, and most of us never receive formal training in how to manage them. Yet, good collaborations can greatly advance research and advocacy, while also building strong networks and supportive communities.
 Drawing on her own experience, Losia shared practical advice and invited participants to contribute to a shared document with open questions like: What are the real costs and benefits of joining or leading collaborations? The goal was to start co-writing a manual on good collaboration practices. However, the discussion was so lively that writing had to wait! Fortunately, plenty of volunteers signed up to keep the project going. 
 
@@ -91,7 +91,7 @@ Drawing on her own experience, Losia shared practical advice and invited partici
 
 ➡️ Thinking about starting a collaboration? Find helpful advice in the workshop slides at <https://osf.io/x6y75/>. You can also help write the SORTEE collaborations manual – contact Losia via the SORTEE Slack or email us at conference@sortee.org, and we will connect you.
 
-## The Confound Hour: Promoting Open Discussions of Scientific Failure at Scientific Conferences
+### The Confound Hour: Promoting Open Discussions of Scientific Failure at Scientific Conferences
 Failure is part of science, so why not celebrate it? During this workshop, the great neuroscientist Megan Hagenauer introduced three creative games she designed for social events at conferences and classrooms. These games encourage conversations about experiments that didn’t work, papers that never got accepted, and all the bumps along the research road, while fostering fun and connection among participants. Failure is still taboo in science, which means researchers rarely share non-significant results, even though doing so could speed up progress and help others learn from their mistakes.
 
 {{< centered-figure src="/img/Conf2025_Workshop 3.png" width="700px" alt="Failures in science">}} 

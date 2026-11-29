@@ -14,7 +14,7 @@ title: "ECR Asks: Professor Antica Čulina"
 
 Thank you to Antica for meeting with me to explain such a large-scale, yet underdiscussed, challenge in research.
 
-# Background
+## Background
 
 {{< figure src="/img/AnticaCulina_Headshot.jpg" width="400px" alt="Headshot of Antica Čulina">}}
 
@@ -26,9 +26,9 @@ Antica kindly joined me on July 13th, 2026, to discuss two of her recent publica
 
 This interview has been edited for length and clarity.
 
-# Q&A
+## Q&A
 
-## What is research waste?
+### What is research waste?
 ECR: *Before reading these papers, I hadn’t heard of research waste. What brought you into researching this topic?*
 
 AC: I was applying for a European Research Council grant to explore some ideas on how to improve research in ecology, but I found it difficult to justify my research proposal because there was so little published evidence to demonstrate that there is an inefficiency problem in the first place. I found a paper in medicine by Iain Chalmers and Paul Glasziou, [Avoidable waste in the production and reporting of research evidence](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(09)60329-9/abstract), where they estimated waste in medical research due to inefficiencies. Using a similar approach, I did a very quick and dirty calculation of research waste in ecology. Initially I intended this only to be used as support for the grant, but it has since become something bigger. I didn’t get the grant, but I kicked off a line of research I do now. This is actually a nice example of how small steps inside of larger projects — even if that final project “failed” — are, in the end, often not a waste after all.
@@ -45,7 +45,7 @@ For our paper, we also came up with a further categorisation to core and exploit
 
 When trying to reduce waste, we need to reduce both core and exploitative waste, but exploitative waste is really the low-hanging fruit. For example, studies that cannot be incorporated into meta-analysis because of incomplete results reporting could easily be saved from waste if the journals ensured that results were reported in full before publishing. It would be easy to incorporate this kind of check into review, so, in terms of cost-benefit analysis, this is the most cost/beneficial change we could quickly make. 
 
-## Causes and consequences
+### Causes and consequences
 
 ECR: *In your paper, you estimated 82-89% of conducted research is wasted. Why is this number so high?*
 
@@ -61,7 +61,7 @@ ECR: *What do you think the consequence of such a high proportion of waste is?*
 
 AC: The consequences are many, but are very difficult to quantify. What bothers me, though, is that incorrect results are worse than waste. Waste means we cannot use the research, but an incorrect result means we can make wrong decisions based on it. You can imagine that in medicine an incorrect result can lead to decisions that have serious consequences for human health. Similarly, in ecology, we risk serious consequences for nature conservation. Non-published results or useless results (e.g. not properly reported) can also have these same consequences, preventing positive change. There is also a risk that, when these inefficiencies and errors are discovered, the already low confidence the general public puts in science could become even lower. 
 
-## Strategies for reducing waste
+### Strategies for reducing waste
 ECR: *Let's say you've done a failed pilot project. Should we be making that available somehow so that other researchers can learn from our failures? Is the end goal of open science to make absolutely everything you did and tried available?*
 
 AC: It depends on whether those failures could be useful information to someone. If you think there is some potential for others to learn from it, there are specific places to publish that. For example, there is a [World Archive of Scientific Trial & Error](https://www.wastejournal.org/), as well as a platform called [protocols.io](https://www.protocols.io/welcome-springernature?utm_term=protocols.io&utm_campaign=ACPG_PF040_EVA1_GL_PB2B_05EM8_prot.io-HS&utm_source=google&utm_medium=cpc&hsa_acc=5708443250&hsa_cam=23698772053&hsa_grp=198461762567&hsa_ad=802196960352&hsa_src=g&hsa_tgt=kwd-1052071098936&hsa_kw=protocols.io&hsa_mt=e&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=23698772053&gbraid=0AAAAAqicVRbt8onzIEjGcWsMJUV1aec7v&gclid=Cj0KCQjw6_HSBhCpARIsANvVltZXD6F3xGaFO_hP7nT6up3MJtq9MxPlVvlAe2Ml8tGL4sMHisgPRdkaArsuEALw_wcB), which gives researchers a place to publicise their failures.

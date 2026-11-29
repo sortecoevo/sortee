@@ -28,7 +28,7 @@ The Piltdown Man hoax highlighted the importance of rigorous scrutiny and scepti
 
 &nbsp;
 
-#### References
+## References
 
 1. [Dawson, C., & Woodward, A. S. (1913).](https://doi.org/10.1144/GSL.JGS.1913.069.01-04.10) On the discovery of a Palaeolithic human skull and mandible in a flint-bearing gravel overlying the Wealden (Hastings Beds) at Piltdown, Fletching (Sussex). Quarterly journal of the geological society, 69(1-4), 117-123.
 
@@ -43,7 +43,7 @@ The Piltdown Man hoax highlighted the importance of rigorous scrutiny and scepti
 
 &nbsp;
 
-#### Acknowledgements
+## Acknowledgements
 I would like to thank Prof. Christopher Dean (Natural History Museum of London), Dr. Todd C. Rae (University of Sussex), and all the pro-open science early career researchers that I came across at different conferences and museums for the conversations that inspired the content of this blog post.    
 
 &nbsp;

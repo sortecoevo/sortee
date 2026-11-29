@@ -23,7 +23,7 @@ layout: page
 
 &nbsp;
 
-# English   
+## English   
 
 SORTEE - Society for Open, Reliable, and Transparent Ecology and Evolutionary biology   
 
@@ -38,7 +38,7 @@ Additional keywords: Evolution, Open science, Reliability, Repeatable, Repeatabi
 
 &nbsp;
 
-# Español 
+## Español 
 ### (Spanish)
 
 SORTEE - Sociedad para la ecología abierta, confiable y transparente y la biología evolutiva
@@ -56,7 +56,7 @@ Palabras clave adicionales: Evolución, Ciencia abierta, Fiabilidad, Repetible, 
 
 &nbsp;
 
-# Français 
+## Français 
 ### (French)   
 
 SORTEE - Société pour une écologie ouverte, fiable et transparente et une biologie évolutive    
@@ -73,7 +73,7 @@ Mots-clés supplémentaires : Évolution, Science ouverte, Fiabilité, Répétab
 
 &nbsp;
 
-# Português 
+## Português 
 ### (Portuguese)    
 
 SORTEE - Sociedade para Ecologia Aberta, Confiável e Transparente e Biologia Evolutiva    
@@ -90,7 +90,7 @@ Palavras-chave adicionais: Evolução, Ciência aberta, Confiabilidade, Repetív
 
 &nbsp;
 
-# Hrvatski 
+## Hrvatski 
 ### (Croatian)   
 
 SORTEE - Društvo za otvorenu, pouzdanu i transparentnu ekologiju i evolucijsku biologiju    
@@ -108,7 +108,7 @@ Dodatne ključne riječi: Evolucija, Otvorena znanost, Pouzdanost, Ponovljivo, P
 
 &nbsp;
 
-# 中国人 
+## 中国人 
 ### (Chinese)    
 
 SORTEE - 开放、可靠和透明的生态学和进化生物学协会   
@@ -125,7 +125,7 @@ SORTEE 网站是英文的，但您可以使用翻译工具来阅读。 例如，
 
 &nbsp;
 
-# عربي
+## عربي
 
 ### (Arabic)   
 
@@ -137,7 +137,7 @@ SORTEE - جمعية علم البيئة والبيولوجيا التطورية 
 
 &nbsp;
 
-# 日本 
+## 日本 
 ### (Japanese)   
 
 SORTEE - 開かれた、信頼できる、透明な生態学と進化生物学会   
@@ -154,7 +154,7 @@ SORTEE の Web サイトは英語ですが、翻訳ツールを使用して読�
 
 &nbsp;
 
-# Polski 
+## Polski 
 ### (Polish)   
 
 SORTEE - Towarzystwo Otwartej, Niezawodnej i Przejrzystej Ekologii i Biologii Ewolucyjnej   
@@ -171,7 +171,7 @@ Dodatkowe słowa kluczowe: Ewolucja, Otwarta nauka, Wiarygodność, Powtarzalno�
 
 &nbsp;
 
-# Русский 
+## Русский 
 ### (Russian)   
 
 SORTEE - Общество открытой, надежной и прозрачной экологии и эволюционной биологии    
@@ -188,7 +188,7 @@ SORTEE — это сервисная организация, которая об
 
 &nbsp;
 
-# हिंदी
+## हिंदी
 ### (Hindi)
 
 SORTEE - सोसाइटी फॉर ओपन, रिलायबल, एंड ट्रांसपेरेंट इकोलॉजी एंड इवोल्यूशनरी बायोलॉजी    
@@ -205,7 +205,7 @@ SORTEE वेबसाइट अंग्रेज़ी में है, ल�
 
 &nbsp;
 
-# বাংলা
+## বাংলা
 ### (Bengali)   
 
 SORTEE - উন্মুক্ত, নির্ভরযোগ্য এবং স্বচ্ছ পরিবেশবিদ্যা এবং বিবর্তনীয় জীববিজ্ঞানের জন্য সোসাইটি 
@@ -222,7 +222,7 @@ SORTEE ওয়েবসাইটটি ইংরেজিতে, কিন্�
 
 &nbsp;
 
-# اردو
+## اردو
 ### (Urdu)    
       
  SORTEE - سوسائٹی برائے کھلی، قابل اعتماد، اور شفاف ماحولیات اور ارتقائی حیاتیات SORTEE ایک سروس آرگنائزیشن ہے جو ماحولیات، ارتقائی حیاتیات اور متعلقہ شعبوں میں ثقافتی اور ادارہ جاتی تبدیلیوں کے ذریعے وشوسنییتا اور شفافیت کو بہتر بنانے کے لیے کام کرنے والے محققین کو اکٹھا کرتی ہے۔ ان شعبوں میں تحقیق کو بہتر بنانے میں دلچسپی رکھنے والے کوئی بھی شخص تجربہ سے قطع نظر اس میں شامل ہونے کا خیرمقدم کرتا ہے۔ سوسائٹی دائرہ کار، رکنیت اور مقاصد میں بین الاقوامی ہے۔ SORTEE ویب سائٹ انگریزی میں ہے، لیکن آپ اسے پڑھنے کے لیے ترجمے کا ٹول استعمال کر سکتے ہیں۔ مثال کے طور پر، https://translate.google.com اضافی مطلوبہ الفاظ: ارتقاء، کھلی سائنس، قابل اعتماد، دوبارہ قابل تکرار، دہرائی جانے والی، نقل، نقل، ڈیٹا، کوڈ، ورک فلو، پری پرنٹ، تولیدی صلاحیت، سائنس ایکویٹی، سائنس کلچر، ریسرچ کلچر
@@ -233,7 +233,7 @@ SORTEE ওয়েবসাইটটি ইংরেজিতে, কিন্�
 
 &nbsp;
 
-# bahasa Indonesia 
+## bahasa Indonesia 
 ### (Indonesian)   
 
 SORTEE - Masyarakat untuk Ekologi dan Evolusi yang Terbuka, Andal, dan Transparan   
@@ -250,7 +250,7 @@ Kata kunci tambahan: Evolusi, Sains terbuka, Keandalan, Dapat Diulang, Pengulang
 
 &nbsp;
 
-# Deutsch 
+## Deutsch 
 ### (German)    
 
 SORTEE - Gesellschaft für offene, verlässliche und transparente Ökologie und Evolutionsbiologie   

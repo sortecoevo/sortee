@@ -7,7 +7,7 @@ description: Upcoming conference by the Society for Open, Reliable, and Transpar
 title: Upcoming SORTEE conference
 ---
 
-# **SORTEE Conference 2026 is over and we are looking forward to the next one in 2027!**
+## **SORTEE Conference 2026 is over and we are looking forward to the next one in 2027!**
 
 Hard to believe, but #SORTEE2026 Conference is now over. This year we brought together 225 participants from across 6 continents 🌏🌎🌍, all passionate about open science!
 
@@ -30,7 +30,7 @@ To join the SORTEE mailing list and receive conference updates, click [here](htt
 
 ------------------------------------------------------------------------
 
-## **Accessibility**
+### **Accessibility**
 
 SORTEE conferences are held online via Zoom. To attend a SORTEE conference, you will need a computer with a reliable internet connection in a quiet space, preferably with a webcam. The online Zoom format was chosen to make the conference accessible to more people, since travel can be expensive or impossible for some. Registration is free for SORTEE members and membership itself may be free depending on your status (join at <https://www.sortee.org/join>).
 
@@ -42,7 +42,7 @@ If you have any questions or suggestions regarding accessibility and diversity a
 
 ------------------------------------------------------------------------
 
-## **About SORTEE conferences**
+### **About SORTEE conferences**
 
 A SORTEE conference is an online forum featuring many interactive sessions, all about making research in fields related to ecology and evolutionary biology more open, transparent and reliable. At a SORTEE conference, participants:
 

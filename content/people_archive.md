@@ -6,7 +6,7 @@ description: People of Society for Open, Reliable, and Transparent Ecology and E
 title: Previous Board Members
 ---
 
-### Former members of the Board of Directors
+## Former members of the Board of Directors
 
  
 
@@ -114,7 +114,7 @@ synthesis and meta-research in ecology and evolution.
 
 &nbsp;  
 
-### Founding Members   
+## Founding Members   
 
 Members who contributed to the establishment of the Society in 2020 were:   
 

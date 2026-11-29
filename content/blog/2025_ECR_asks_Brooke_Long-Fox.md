@@ -16,7 +16,7 @@ title: "ECR Asks: Dr. Brooke Long-Fox"
 
 I would like to wholeheartedly thank Brooke for sharing her time, personal story, and thoughts with me. This conversation was a valuable insight into the behind-the-scenes intersection of research and politics, and I hope many ECRs may benefit from gaining some understanding of this challenge.
 
-# Q&A
+## Q&A
 
 {{< figure src="/img/Brooke_Long-Fox.jpg" width="200px" alt="headshot of Brooke Long-Fox">}} 
 
@@ -31,7 +31,7 @@ In this month's Q&A I spoke with [Brooke Long-Fox](https://www.linkedin.com/in/b
 
 This interview has been edited for length and clarity.
 
-## US NSF ADVANCE Grants: Intention and Termination
+### US NSF ADVANCE Grants: Intention and Termination
 
 ECR: You were part of a DEI-focused grant supporting gender equity for STEM faculty. Could you briefly describe this grant's objectives and outcomes?
 
@@ -67,7 +67,7 @@ ECR: What effect has the cancellation of these grants had on greater DEI efforts
 
 BLF: The terminations have had a disproportionate impact because many principal investigators (PIs) and team leads were [women and individuals from historically underserved communities](https://www.science.org/content/article/nsf-s-grant-cuts-fall-heaviest-scientists-underrepresented-groups). When funding tied to those roles disappears, it undercuts both their research momentum and their visibility on campus which are key factors in promotion, tenure, and leadership opportunities. Beyond the individual careers, the infrastructure those grants supported  (peer‑mentoring networks, ally‑training programs, policy audits, data dashboards) has stalled or disappeared altogether. Losing that coordinated support makes it harder for institutions to address equity gaps systematically and sends a discouraging signal to early‑career researchers who had begun to see pathways opening. The cancellations create a setback both for the people leading the work and for the broader DEI progress the grants were designed to sustain.
 
-## Closed Science
+### Closed Science
 
 ECR: Universities have been under a lot of scrutiny and pressure to roll-back DEI programs, but how do you think this is affecting science more broadly? Is this also affecting other institutions, for example, non-profits and industry?
 
@@ -87,7 +87,7 @@ ECR: Talk about non-transparent research. Retroactively retracting information i
 
 BLF: Exactly. And it's happening more broadly than people realize. It creates barriers to research and public accountability. In response, groups of scientists have been working to preserve offline or privately hosted copies of critical datasets and reports.
 
-## What Can ECRs Do?
+### What Can ECRs Do?
 
 ECR: Compared to the pressure exerted by the funding bodies and the institutes, the actual individual can often feel powerless. What do you think are some actions that the individual researcher, particularly the ECR, can do to make sure that we aren't compromising on DEI?
 

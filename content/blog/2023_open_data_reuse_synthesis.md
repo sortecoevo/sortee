@@ -36,7 +36,7 @@ A final proposal was to start a group of evidence synthesists with the support o
 
 ---
 
-### References
+## References
 
 1.	Soeharjono, S. and Roche, D.G. (2021) Reported Individual Costs and Benefits of Sharing Open Data among Canadian Academic Faculty in Ecology and Evolution. BioScience 71, 750–756 https://doi.org/10.1371/journal.pbio.1002295 
 

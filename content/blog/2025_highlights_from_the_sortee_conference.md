@@ -14,7 +14,7 @@ banner: img/SORTEE_conference_logo.png
 
 {{< toc >}}
 
-# A Glimpse into the SORTEE 2025 Conference
+## A Glimpse into the SORTEE 2025 Conference
 
 The 2025 SORTEE conference once again brought together researchers from all career stages, all levels of experience in open science, and from nearly every time zone. It featured 19 interactive sessions over more than 24 hours in a single continuous Zoom meeting, from Wednesday 15 October at 7:00 am UTC to Thursday 16 October at 10:00 am UTC. All of the sessions shared a common goal: to make research in ecology, evolutionary biology, and related fields more open, transparent, and reliable!
 
@@ -38,7 +38,7 @@ We are looking forward to seeing you at the next [SORTEE conference](https://sor
 ---
 
 
-# The SORTEE 2025 Conference in Numbers
+## The SORTEE 2025 Conference in Numbers
 **At the SORTEE 2025 conference, there were:**
 + 272 registrants
 + A maximum of 71 people connected at the same time!
@@ -79,7 +79,7 @@ We are looking forward to seeing you at the next [SORTEE conference](https://sor
 
 ---
 
-# A few words from the SORTEE 2025 Conference Committee
+## A few words from the SORTEE 2025 Conference Committee
 Have you ever wondered what it is like to organise a conference? Well, here are a few things we wanted to share with you. Since the committee first met in early February, our goal has been to organise a successful open science event as accessible and welcoming as possible. 
 
 There were so many tasks ahead of us! Luckily, we did not start from scratch and could build on previous SORTEE conferences’ volunteer work. As in other years, two of the biggest challenges were to find volunteers and teach them about technical assistance, and to create a 24-hour program that flowed smoothly without overlap and met the needs of all session facilitators. We focused on all the little details, from figuring out how to use Zoom whiteboards to making sure automatic transcription did not suddenly change language for everyone (oh dear!). We hope we did it well! Our facilitators also played a huge role by volunteering to lead exciting sessions on a wide range of open science topics and activities. 
@@ -92,7 +92,7 @@ But above all, we finished with a strong sense of achievement and joy, especiall
 
 > “Many thanks to the great conference team!! It is so nice to see it went so well!" A comment from an attendee at the SORTEE 2025 conference
 
-## Who is behind the SORTEE 2025 Conference Committee?
+### Who is behind the SORTEE 2025 Conference Committee?
 
 We were a team of seven. Most of us were based in Europe — except Stephanie, who joined us from Canada!
 
@@ -118,7 +118,7 @@ We were a team of seven. Most of us were based in Europe — except Stephanie, w
 
 
 ---
-# Conference accessibility
+## Conference accessibility
 
 Each year, the SORTEE Conference Committee brainstorms new ways to make the conference more accessible and inclusive. For example, this year’s new feature allowed attendees to view transcripts in their own language through real-time automatic translation. We were delighted to receive such positive feedback from our participants, and we would like to share a few highlights:
 
@@ -138,7 +138,7 @@ Each year, the SORTEE Conference Committee brainstorms new ways to make the conf
 
 ---
 
-# Contact and links
+## Contact and links
 + Contact the conference committee at conference@sortee.org. 
 + Access the document repository of the conference at <https://osf.io/jk9yu/>.
 + Download and adapt the program app to your conference at <https://github.com/SORTEE/Conference-app>.

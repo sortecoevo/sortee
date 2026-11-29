@@ -12,7 +12,7 @@ title: "ECR Asks: Professor Steven Cooke"
 
 'ECR Asks' is a series of Q&A sessions where I speak with experienced SORTEE members to explore their journey in, and perspectives on, open science and transparent research. With the goal of supporting early career researchers like myself, this series aims to answer big questions and share practical insights on navigating the ever evolving landscape of open science and academia.
 
-# Q&A
+## Q&A
 
 Before beginning my PhD, I thought I had a clear understanding of how academic authorship worked: if you contributed to a project, your name went on the paper, and your position in the author list reflected the extent of your contribution --- with the PI serving as the anchor at the end. As I've progressed through my academic career, however, I've realised that the simple guidelines don't always fit the messy realities of real-world research projects. Instead, authorship often seems to be shaped by "unspoken rules" and highly situational informal norms that can require the guidance of a mentor to understand.
 
@@ -22,7 +22,7 @@ This month, I spoke with [Professor Steven Cooke](https://www.fecpl.ca/), Profes
 
 This interview has been edited for length and clarity.
 
-## Authorship Basics
+### Authorship Basics
 
 *ECR: What kind of paper contribution warrants authorship as opposed to an acknowledgement?*
 
@@ -46,7 +46,7 @@ SC: I've been a part of a lot of selection panels and, to be blunt, we're not do
 
 While it's great to be working towards fairer crediting systems, these conversations can't stop science. I've seen efforts, especially on the front end, to really try and establish authorship guidelines, but these rigid guidelines have stymied creativity, and, in many ways, killed a paper. With authorship there's too much nuance to be easily captured in any simple crediting approach. It's often easier to just keep the conversation between all collaborators open.
 
-### Non-Academic Authors and Diverse Contributions
+#### Non-Academic Authors and Diverse Contributions
 
 *ECR: Big projects, particularly in ecology, often depend heavily on non-academic contributions such as from landowners, administrators, indigenous experts, and field staff. As you established in your 2021 perspectives paper, '[Contemporary authorship guidelines fail to recognize diverse contributions in conservation science research](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1002/2688-8319.12060)', these contributions deserve to be recognised. Would you be able to give a brief outline of the idea behind this paper?*
 
@@ -54,7 +54,7 @@ SC: The genesis of that perspective paper was the idea that there were key peopl
 
 We know that work that's done collaboratively and that's co-produced with other parties --- such as an indigenous community, parliamentary government, or wildlife managers --- is more likely to be used by those parties. If you've done co-production properly, it's really obvious as to who the authors are. These groups would have helped to identify the questions, frame and interpret the study, and may have even helped with the funding, and so they've clearly earned authorship with those things. Something like a landowner simply granting access to land wouldn't suffice for authorship but if that landowner accompanied you to the spring that's in the back corner of their property, told you things about it ecologically that they'd observed over their lifetime, or that had been passed down through generations, and actively engage in the ongoing study and results, that would be a different story.
 
-### Messy Case Studies
+#### Messy Case Studies
 
 *ECR: In a situation where a researcher has originally begun a project, but others have later completed the analysis or writing, how should authorship be fairly assigned? So, for example, if somebody spent several years starting up a new field site from which ultimately multiple papers were generated, even after that original researcher has moved on and started working in another space, should they be receiving authorship on all resultant papers from that field site or project?*
 

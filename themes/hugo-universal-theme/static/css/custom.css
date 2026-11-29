@@ -130,6 +130,10 @@ table th {
 #main-content:focus {
   outline: none;
 }
+/* 404 subtitle is a <p class="h4"> rather than a heading; keep the theme spacing */
+#error-page p.h4 {
+  margin-bottom: 40px;
+}
 
 /* Darker green (#3f734b, 5.6:1 on white) for text and for backgrounds behind
    white text; the theme's #6aae7a is only 2.6:1. Decorative uses keep #6aae7a. */

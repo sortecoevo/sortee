@@ -15,7 +15,7 @@ Being part of SORTEE means joining a global open science community dedicated to 
 
 For this first interview of the *ECR Asks* series, I want to sincerely thank Tim for a really fun conversion\! While I have many more questions, I hope that this first installment of *ECR Asks* can be an interesting and informative read for my fellow ECRs.
 
-# Q\&A
+## Q\&A
 
 {{< figure src="/img/THP_headshot_2021.jpg" width="300px" alt="headshot of Tim Parker">}}
 
@@ -25,13 +25,13 @@ For this Q\&A, I spoke with [Tim Parker](https://www.whitman.edu/academics/major
 
 This interview has been edited for length and clarity.
 
-## What Brought You To Open Science?
+### What Brought You To Open Science?
 
 *ECR: On your website biography, you talk about your first step into open science when you conducted the meta-review on blue tit colouration. Can you tell me a little about this project and what stage in your career were you when you undertook it?*
 
 TP: I was what in the United States would be referred to as an Assistant Professor, meaning I was a newly hired academic. What had motivated me, however, was experience from my postdoctoral research. I had a large dataset and was comparing it to numerous studies that made claims about blue tit behavior and traits. I wasn’t finding evidence consistent with those claims and began to wonder what was wrong—was it my dataset? My methods? As I carefully reviewed those studies, I started identifying methodological issues that increased the risk of bias, and those concerns led me to conduct the meta-analysis. It was actually a very high-risk strategy for me because I needed to publish good research to keep my job. I ended up investing a significant amount of my time into this study that could have easily been rejected by peer reviewers who were unhappy with it, as I was essentially calling out an entire body of literature and questioning its validity. It wasn’t necessarily a smart move, but it was something I felt compelled to do. I was fortunate to have received very sympathetic peer reviewers, and as a result, the paper got published. Open Science wasn’t as big of a discussion when I started on this project but it paid off, and significantly changed the course of my career.
 
-## Who Is Responsible For Open Science?
+### Who Is Responsible For Open Science?
 
 *ECR: Until the end of last year you were a board member of the TOP (Transparency and Openness Promotion) committee, part of the Center for Open Science. As part of this position, you were involved with updating and maintaining the TOP Guidelines for open science (updates that have recently been released as a [preprint](https://osf.io/preprints/metaarxiv/nmfs6_v2)). In the [original 2015 TOP Guidelines](https://osf.io/preprints/osf/vj54c_v1) paper, the authors wrote that while most scientists value open science, they operate in an academic reward system that does not sufficiently incentivise open practices. They wrote that while everyone would benefit, no one is incentivised to do so. A decade since the publication of that paper, do you feel that much has changed?*
 
@@ -41,7 +41,7 @@ TP: It's interesting because in some ways a lot has changed, and in others, not 
 
 TP: The power largely lies with the gatekeepers. Journals have exercised some power, which has led to relatively good data sharing in ecology. They have basically said, "if you want to publish a paper with us, you have to archive your data," and although it's far from perfect and varies among journals, it’s moving in the right direction. The amount of publicly available data has increased significantly in the last 15 years. But funders also have substantial power and haven't fully leveraged it. Funders have promoted open access in some cases—such as through [Plan S](https://www.coalition-s.org/) in Europe, which mandates certain levels of open access publication—but funders have not strongly prioritized replication, pre-registration, or registered reports, making those practices relatively uncommon. Scientific institutions, including research universities and foundations, have generally done little. Hiring and promotion decisions could include criteria for transparency and reliability, but they often do not.
 
-## ECRs In Open Science: What Can We Do?
+### ECRs In Open Science: What Can We Do?
 
 *ECR: As a PhD researcher at the beginning of my academic career, it sometimes feels impossible to have any impact. I am lucky to be published, win a grant, gain exposure, or get a job, and I can't always be picky about openness except within the remit of my own research. What advice would you give to early-stage researchers who care about open science but have little influence?*
 

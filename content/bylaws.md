@@ -16,19 +16,19 @@ _The Terms of Reference for the Senior Advisory Board can be found [here](https:
 
 &nbsp;
 
-#### Article 1. Corporate Name and Offices  
+## Article 1. Corporate Name and Offices  
  
 The name of this Corporation shall be SORTEE (Society for Open, Reliable, and Transparent Ecology and Evolutionary Biology). The registered office of SORTEE shall be in the City of Salem, State of Oregon or at such office at such other places within or without the State of Oregon as the Board of Directors may from time to time determine.
 
 &nbsp;  
 
-#### Article 2. Purpose   
+## Article 2. Purpose   
 
 SORTEE is a research and educational organization within the meaning of Section 501(c)(3) of the Internal Revenue Code that brings together researchers working to improve reliability and transparency through cultural and institutional changes in ecology, evolutionary biology, and related fields broadly defined. Anyone interested in improving research in these disciplines is welcome to join, regardless of experience. The society is international in scope, membership, and objectives.
  
 &nbsp;  
 
-#### Article 3. Members     
+## Article 3. Members     
  
 **3.1**	Qualifications. Persons eligible for membership in the corporation shall meet the following criteria:    
 **(a)** For an eligible person to become a voting member, the person must have a research, scholarly, or professional  interest in improving reliability and transparency through cultural and institutional changes in ecology, evolutionary biology, ethology, environmental science, conservation science, and related fields, and       
@@ -49,7 +49,7 @@ The Board of Directors shall establish application procedures for membership and
 
 &nbsp;  
 
-#### Article 4. Restrictions      
+## Article 4. Restrictions      
 
 **4.1** SORTEE is not formed for pecuniary or financial gain and no part of its assets, income, or profit shall be distributed to or inure to the benefit of its Directors or officers. 
 
@@ -59,7 +59,7 @@ The Board of Directors shall establish application procedures for membership and
  
 &nbsp;  
  
-#### Article 5. Directors     
+## Article 5. Directors     
 
 **5.1**	Board. The Board of Directors shall manage the business and affairs of this Corporation. The number of Directors shall consist of nine (9) Directors. Two (2) seats on the Board of Directors will be reserved for members who are graduate students at the time they are elected. The remaining seven (7) Board of Directors positions will be open to any member. A person need not be a resident of the State of Oregon to be eligible for election or appointment as a Director. Each Director shall be elected for the term of three years starting January 1 after their election and serving until (a) the Director’s successor shall be elected, or (b) the Director’s earlier resignation or removal. Directors may not serve more than one term consecutively. After a hiatus of one year, members may serve again on the Board of Directors. All board members are required to have a valid email address. 
 
@@ -94,7 +94,7 @@ The Board of Directors shall establish application procedures for membership and
 
 &nbsp;  
 
-#### 6. Officers      
+## 6. Officers      
 
 The officers of the Corporation comprise the Executive Committee and shall be chosen by the Directors and shall be a President, President-Elect, Past President, Secretary, and Treasurer. The Board of Directors may also choose one or more Vice Presidents and such other officers as it shall deem necessary. Any number of offices may be held by the same person.
 
@@ -114,13 +114,13 @@ The officers of the Corporation comprise the Executive Committee and shall be ch
 
 &nbsp;  
 
-#### 7. Corporate Records       
+## 7. Corporate Records       
 
 Any member, in person or by attorney or other agent, shall, upon written demand, stating the purpose thereof, have the right during the usual hours for business to inspect for any proper purpose the corporation’s books and records, and to make copies or extracts therefrom at the Director’s expense and in a manner that does not disrupt the business of the Corporation.  
 
 &nbsp;  
 
-#### 8. Miscellaneous Provisions     
+## 8. Miscellaneous Provisions     
  
 **8.1**	Disallowance of Compensation. Any payments made to an officer, Director or employee of the Corporation such as a salary, commission, bonus, interest, rent, travel or entertainment expense incurred by this officer, Director or employee, which may constitute disallowance of the Corporation by any taxation authority shall be reimbursed by such officer, Director or employee to the Corporation to the full extent of such disallowance. It shall be the duty of the Directors to enforce payment of each such amount disallowed. In lieu of payment by the officer, Director or employee, subject to the determination of the Directors, proportionate amounts may be withheld from future compensation payments to that officer until the amount owed to the Corporation has been recovered. 
 
@@ -132,7 +132,7 @@ Any member, in person or by attorney or other agent, shall, upon written demand,
 
 &nbsp;  
 
-#### Article 9. Amendments      
+## Article 9. Amendments      
 
 The power to adopt, amend or repeal the Bylaws or adopt new Bylaws shall be vested in the membership. Amendments or repeal of any bylaws may be initiated by the Board of Directors or by a petition of at least 10% of the members.  Such adoption, amendment or repeal requires an affirmative vote of two-thirds of the votes cast at any regular meeting or at any special meeting if notice in writing of the proposed amendment is contained in the special meeting notice thirty (30) days prior to the meeting date.
 

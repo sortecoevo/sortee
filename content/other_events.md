@@ -12,7 +12,7 @@ SORTEE members organise workshops and webinars. Details will be announced to SOR
 
 &nbsp;  
 
-### Solicitation   
+## Solicitation   
 
 To **propose a workshop or webinar**, please [click here](https://forms.gle/m1x5HbQMtgbrtctP7).
 
@@ -74,11 +74,11 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 ---
 &nbsp;
 
-# Past events  
+## Past events  
 
-## May 2026
+### May 2026
 
-### **Title:** *Assessing Computational Reproducibility in Ecology and Evolution*
+#### **Title:** *Assessing Computational Reproducibility in Ecology and Evolution*
 
 **Presenter:** Steven Kambouris\
 **Type:** Webinar\
@@ -87,9 +87,9 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 **Summary:** Researchers are increasingly sharing both the data and code associated with research publications in open repositories and archives. This makes it easier for interested researchers to computationally reproduce the results reported in a publication, by re-running that code with the data. This presentation examines the activity of computationally reproducing published results, by presenting and discussing the outcomes of my attempts to reproduce results from the Ecology and Evolution literature published over 2015-17. I will cover the technical aspects of my efforts to get R code from different times and versions to run, highlighting both my successes and failures, but will also address more fundamental questions, such as how we might decide on the criteria to judge whether a reproduction attempt has been "successful" or not. I will also discuss the benefits (and difficulties) of working reproducibly when embarking on assessments of computational reproducibility of other work.\
 [Recording](https://www.youtube.com/watch?v=S7-X-bfvQCA)
 
-## March 2026
+### March 2026
 
-### **Title:** *On what makes good sharable and reproducible R code, how to do it, and why it’s good for science*
+#### **Title:** *On what makes good sharable and reproducible R code, how to do it, and why it’s good for science*
 
 **Presenter:** Dr. Dax Kellie, Atlas of Living Australia\
 **Type:** Webinar\
@@ -98,9 +98,9 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 **Duration:** 60 min\
 **Summary:** Using code for data wrangling, analysis and visualisation is increasingly seen as fundamental to quantitative ecology and biology. In addition, there is an increasing push for scientists to share their code alongside their publications for reproducibility. However, sharing code does not by itself equate to an analysis being reproducible. Despite many scientists using code, many lack formal training in best coding practices, and this makes scientific code particularly prone to formatting that reduces the chances of a code script running again without fail in a year’s time. The inability to rerun scientific analyses inhibits scientists (and your future self) from verifying or building upon previous results. In this talk, I’ll provide tips for creating readable and reproducible workflows in R, based on personal learnings making R packages and coding resources that support users of Australia’s largest biodiversity data infrastructure, the Atlas of Living Australia. I’ll speak about how each part of a complete workflow – i.e. making code readable, managing files, and creating rendered outputs – not only improves reproducibility but also creates an effective environment for scientific output. These tips will hopefully make everyone feel that they can work reproducibly, and offer ideas of where to start and what to prioritise.\
 
-## February 2026
+### February 2026
 
-### **Title:** *Data all the way down: How uncovering the data underlying research findings impacts every aspect of scholarly communication*
+#### **Title:** *Data all the way down: How uncovering the data underlying research findings impacts every aspect of scholarly communication*
 
 **Panelists:** DataDryad & SORTEE; representatives from Dryad, OpenRXiv, eLife, Morphobank, and British Ecological Society Journals\
 **Type:** Panel\
@@ -109,9 +109,9 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 **Duration:** 60 min\
 **Summary:** We love data — but questions remain: should data be publicly available before article publication? How can we make data sharing easier for researchers? What could AI and big data mean for existing open datasets? This panel will explore the challenges and opportunities of uncovering and sharing the data that underpins research across scholarly communication.\
 
-## October 2025
+### October 2025
 
-### **Title:** *The Risks and Rewards of Large Language Models in (open) Scientific Research*
+#### **Title:** *The Risks and Rewards of Large Language Models in (open) Scientific Research*
 
 **Presenter:** Dr. Tanya Strydom\
 **Type:** Webinar\
@@ -119,9 +119,9 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 **Duration:** 60 min\
 **Summary:** The integration of Large Language Models (LLMs) into the scientific research workflow presents a dual-edged sword. The promise of rapid and automated workflows also introduces the risk of introducing methodological errors with potentially far reaching consequences for our global state of knowledge within scientific fields. This talk aims to critically examine both the technical utility along with the inherent challenges of using LLMs as a research tool. Here I will present a series of case studies on the use of LLMs, weighing up both the pros (utility) and cons (challenges) in these different scenarios. Additionally it is important that we open a discussion on the role of LLMs within an open science framework. How can we ensure transparency, reproducibility, and equitable access when core components of our research is generated by (oftentimes) proprietary 'black-box' tools? This session aims to foster a balanced perspective on LLMs and open a discussion on how we can facilitate the responsible adoption thereof.
 
-## May 2025
+### May 2025
 
-### **Title:** *DisMAP - a visualization, analysis, data-sharing and discovery tool to evaluate marine species distribution changes through time*
+#### **Title:** *DisMAP - a visualization, analysis, data-sharing and discovery tool to evaluate marine species distribution changes through time*
 
 **Presenter:** Melissa Karp\
 **Type:** Webinar\
@@ -130,7 +130,7 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 **Duration:** 60 min\
 **Summary:** The Distribution Mapping and Analysis Portal (DisMAP) is a user friendly and interactive website designed to improve ease of access to and exploration of species distribution data. It allows users to examine changes in species distributions over time by looking at both location maps as well as graphs of key indicators of a species distribution (changes over time in latitude, depth, range limits). In this webinar I will introduce the portal, describe how the data on the portal is compiled and analyzed, and demo how users can interact with the data on the portal. I will also introduce a new R package being developed that provides functions to easily interact with DisMAP APIs.\
 
-### **Title:** *Quarto: Reproducible Analyses in R and Python*
+#### **Title:** *Quarto: Reproducible Analyses in R and Python*
 
 **Presenter:** Saoirse Kelleher / Cecilia Baldoni\
 **Type:** Webinar\
@@ -140,9 +140,9 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 
 &nbsp;
 
-## March 2025
+### March 2025
 
-### **Title:** *Reproducible data analysis in R*
+#### **Title:** *Reproducible data analysis in R*
 
 **Presenter:** [Dr Edward Ivimey-Cook](https://eivimeycook.github.io)\
 **Type:** Workshop\
@@ -155,9 +155,9 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 
 &nbsp;  
 
-## February 2025  
+### February 2025  
 
-### **Title:** *Mothbox - Open Source Science Tools for Biodiversity Research and Conservation*  
+#### **Title:** *Mothbox - Open Source Science Tools for Biodiversity Research and Conservation*  
 
 **Presenter:** Andrew Quitmeyer  
 **Type:** Webinar  
@@ -169,9 +169,9 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 
 &nbsp; 
 
-## January 2025  
+### January 2025  
 
-### **Title:** *Catalyzing Environmental Insights from Open eDNA Results on CALeDNA and the eDNA Explorer*  
+#### **Title:** *Catalyzing Environmental Insights from Open eDNA Results on CALeDNA and the eDNA Explorer*  
 
 **Presenter:** Dr. Rachel Meyer  
 **Type:** Webinar  
@@ -182,9 +182,9 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 
  &nbsp;
 
-## December 2024
+### December 2024
 
-### **Title:** *Building SORTEE relationships with supporters to advance open, reliable, and transparent research practices*  
+#### **Title:** *Building SORTEE relationships with supporters to advance open, reliable, and transparent research practices*  
 
 **Moderator:** Dom Roche  
 **Type:** Panel  
@@ -195,9 +195,9 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 
 &nbsp; 
 
-## November 2024
+### November 2024
 
-### **Title:** *Your Perspectives on Open Science Monitoring: An Idea-a-thon to Inform UNESCO’s Draft Principles (co-hosted by GYA and PLOS)*   
+#### **Title:** *Your Perspectives on Open Science Monitoring: An Idea-a-thon to Inform UNESCO’s Draft Principles (co-hosted by GYA and PLOS)*   
 
 **Presenter:** Agata Morka (Regional Director, Publishing Development (Europe) at PLOS)      
 **Type:** Workshop        
@@ -209,7 +209,7 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 &nbsp;  
 
 
-### **Title:** *In Defense of Depth: Slow Science for Sustainable Progress in Ecology and Evolution*   
+#### **Title:** *In Defense of Depth: Slow Science for Sustainable Progress in Ecology and Evolution*   
 
 **Presenter:** [Dr. Yseult Héjja-Brichard (University of Veterinary Medicine, Vienna)](https://yseulthb.github.io/)      
 **Type:** Webinar        
@@ -220,9 +220,9 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 
 &nbsp;  
 
-## May 2024 
+### May 2024 
 
-### **Title:** *An introduction to using simulations for study design and pre-registration*   
+#### **Title:** *An introduction to using simulations for study design and pre-registration*   
 
 **Presenters:** [Dr Joel L. Pick (University of Edinburgh)](https://joelpick.github.io/)      
 **Type:** Webinar        
@@ -233,9 +233,9 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 
 &nbsp; 
 
-## April 2024 
+### April 2024 
 
-### **Title:** *Is it Really Working? Monitoring and Understanding Open Science Practices*   
+#### **Title:** *Is it Really Working? Monitoring and Understanding Open Science Practices*   
 
 **Presenters:** Dr. Lauren Cadwallader (Open Research Manager of PLOS)        
 **Type:** Webinar        
@@ -246,9 +246,9 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 
 &nbsp;
 
-## March 2024 
+### March 2024 
 
-### **Title:** *So you want to do a replication study? Lessons learned from the Brazilian Reproducibility Initiative*   
+#### **Title:** *So you want to do a replication study? Lessons learned from the Brazilian Reproducibility Initiative*   
 
 **Presenters:** Olavo Amaral (Federal University of Rio de Janeiro (UFRJ), Leopoldo de Meis Institute of Medical Biochemistry)        
 **Type:** Webinar        
@@ -259,7 +259,7 @@ To **request** a workshop or webinar on a particular topic, please [click here](
 
 &nbsp;
 
-### **Title:** *Integrating SQL into R analytical workflows using dbplyr*   
+#### **Title:** *Integrating SQL into R analytical workflows using dbplyr*   
 
 **Panelists:** Julien Brun and Greg Janée (University of California, Santa Barbara)       
 **Type:** Workshop     
@@ -275,9 +275,9 @@ This workshop will cover these main points:
 3.	Hands-on exercise using dbplyr and how it can be used to learn some SQL basics    
 
 &nbsp;
-## January 2024   
+### January 2024   
 
-### **Title:** *A Panel Discussion with Data Editors*   
+#### **Title:** *A Panel Discussion with Data Editors*   
 
 **Panelists:** Paula Lemos-Costa (American Naturalist), Sebastian Lequime (Journal of Evolutionary Biology), Bethany Allen (Proceedings B) & Tad Dallas (Ecology Letters)   
 **Type:** Panel Discussion     
@@ -287,9 +287,9 @@ This workshop will cover these main points:
 **Summary:** In recent years, a handful of journals within Ecology, Evolutionary Biology and related fields have been trialing a “Data Editor” role within the peer-review process. Data editors focus their review on the data associated with a potential publication, with the goal to improve the reliability and transparency of publications. But how does/should the data review process work? Has it been a success? Should all journals adopt such a step in their peer-review process? What should authors do to ensure their data passes a data review? To explore these questions and more, we have invited three data editors from three different evo/eco journals to take part in a panel discussion. We aim to facilitate a lively discussion that draws on the experience of the panel, and the interest and questions from the audience.
 &nbsp;
 
-## November 2023     
+### November 2023     
 
-### **Title:** *How to prepare and publish research data in open access repositories*
+#### **Title:** *How to prepare and publish research data in open access repositories*
 
 **Presenters:** [Dr Michael Oellermann](https://orcid.org/0000-0001-5392-6737)  
 **Type:** Webinar   
@@ -301,9 +301,9 @@ This workshop will cover these main points:
 
 &nbsp;
 
-## September 2023     
+### September 2023     
 
-### **Title:** *Dashboards: Using R to Create Actionable Science*
+#### **Title:** *Dashboards: Using R to Create Actionable Science*
 
 **Presenters:** Ben Best and Marcus Beck, in collaboration with Enrique Montes and Tylar Murray       
 **Type:** Workshop   
@@ -316,9 +316,9 @@ Anyone interested in learning how to expand existing R skills for dashboard deve
 
 &nbsp;
 
-## May 2023
+### May 2023
 
-### **Title:** *Integrating JavaScript libraries into R for Dynamic Visualizations*
+#### **Title:** *Integrating JavaScript libraries into R for Dynamic Visualizations*
 
 **Presenters:** Sam Csik and An Bui   
 **Type:** Workshop   
@@ -331,9 +331,9 @@ In this hands-on live-coding workshop, we’ll explore the {DT}, {plotly}, and {
 
 &nbsp;
 
-## April 2023
+### April 2023
 
-### **Title:** *The UNESCO Recommendation on Open Science*
+#### **Title:** *The UNESCO Recommendation on Open Science*
 
 **Presenters:** [Ana Persic](https://www.wilsoncenter.org/person/ana-persic) (Chief of Science Policy and Partnerships, UNESCO), [Eleanor Haine](https://en.ccunesco.ca/about-ccunesco/our-team) (Canadian Commission for UNESCO)   
 **Type:** Webinar   
@@ -347,9 +347,9 @@ This webinar will explore how the UNESCO Recommendation on Open Science provides
 
 &nbsp;
 
-## March 2023
+### March 2023
 
-### **Title:** *UK ambassadors for life sciences data stewardship*    
+#### **Title:** *UK ambassadors for life sciences data stewardship*    
 **Presenters:** Gabriela Lopez-Gonzalez (University of Leeds), Richard Ostler (Rothamsted Research), Xenia Perez Sitja (University of Bradford/ELIXIR-UK)     
 **Type:** Webinar       
 **Date and Time:** March 30 2023 at 16:00 UTC   
@@ -363,9 +363,9 @@ This webinar will explore the model of this Fellowship and its current outputs. 
 
 &nbsp; 
 
-## Febuary 2023  
+### Febuary 2023  
 
-### **Title:** *Equitability in data reuse in microbial ecology*   
+#### **Title:** *Equitability in data reuse in microbial ecology*   
 **Presenter:** Dr. Stephanie Jurburg  
 **Type:** Webinar   
 **Date and time:** Feb 20 2023 at 14:00 UTC   
@@ -375,9 +375,9 @@ This webinar will explore the model of this Fellowship and its current outputs. 
 
 &nbsp;
 
-## January 2023  
+### January 2023  
 
-### **Title:** *Using and contributing open data to the Global Biodiversity Information Facility (GBIF)*   
+#### **Title:** *Using and contributing open data to the Global Biodiversity Information Facility (GBIF)*   
 **Presenter:** Carole Sinou  
 **Type:** Workshop  
 **Date and time:** Jan 24 2023 at 10:00 EST (UTC 15:00)  
@@ -393,9 +393,9 @@ You will also discover how you can use GBIF mediated data in your own research a
 
 &nbsp;  
 
-## December 2022    
+### December 2022    
 
-### **Title:** *Open Educational Resources as a Tool for More Inclusive Teaching in E&E*    
+#### **Title:** *Open Educational Resources as a Tool for More Inclusive Teaching in E&E*    
 **Presenter:** Natasha Gownaris    
 **Type:** Workshop   
 **Date and time:** Dec 5 2022 at 9:00 EST (UTC 14:00)	  
@@ -411,9 +411,9 @@ Objective 4: Learn how to use Hypothesis.io for community commenting on OER.
 
 &nbsp;  
 
-## November 2022    
+### November 2022    
 
-### **Title:** *An Ecologist’s Introduction to Transitioning into Data Science*    
+#### **Title:** *An Ecologist’s Introduction to Transitioning into Data Science*    
 **Presenter:** Alessandro Filazzola and Sophie Breitbart    
 **Type:** Workshop    
 **Date and time:** Nov 2nd 2022 at 10:00 EDT (UTC 14:00)   
@@ -428,9 +428,9 @@ Objective 4: Learn how to use Hypothesis.io for community commenting on OER.
 
 &nbsp;  
 
-## October 2022   
+### October 2022   
 
-### **Title:**	*Creating reproducible workflows in R with the targets:: package*   
+#### **Title:**	*Creating reproducible workflows in R with the targets:: package*   
 **Presenter:** Elliot Gould   
 **Type:** Workshop   
 **Date and time:** Oct 20 2022 at 4:00 pm AEDT (UTC 05:00)  
@@ -447,8 +447,8 @@ Objective 4: Learn how to use Hypothesis.io for community commenting on OER.
 
 &nbsp;
 
-## September 2022  
-### **Title:**	*Authoring documents, websites, presentations, and more with Markdown*	 
+### September 2022  
+#### **Title:**	*Authoring documents, websites, presentations, and more with Markdown*	 
 **Presenter:** Alexa Fredston	  
 **Type:** Workshop   
 **Date and time:** Sept 14 2022	at 1:00 pm  EDT   

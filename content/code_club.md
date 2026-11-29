@@ -4,7 +4,6 @@ description: Other events by Society for Open, Reliable, and Transparent Ecology
 title: "SORTEE code club"
 ---
 
-# SORTEE Code Club  
 &nbsp;  
   
 ## What is Code Club?  

@@ -92,17 +92,17 @@ To celebrate SORTEE's 2-year anniversary in December 2022, we'd like to look bac
     
     *With thanks to 2021 SORTEE Committee Members for drafting these questions.*
 
-### Who answered?
+## Who answered?
 
 Most members who answered our questions were academic researchers: 38% **PIs** (professors, researchers, lecturers), 33% **postdocs**, and 20% **graduate students**.
 PIs were overrepresented in this blog series compared to our full list of members which skews more towards early-career researchers (in 2021 and 2022).
 We also had a couple of **members of NGOs** and of **research support staff**.
 
-### Which open research questions were the most answered?
+## Which open research questions were the most answered?
 
 The answers to the four most answered questions provided inspiring stories of personal paths toward the adoption of open research practices, as well as some interesting perspectives on areas for improvement in members' research fields.
 
-### How did you become interested in open research?
+## How did you become interested in open research?
 
 Many members felt lucky to have been **exposed to the subject early on** (team, mentor, teacher), or to have met **like-minded people**.
 At SORTEE, we work to create a welcoming environment for exchanges and to give a sense of community to our members, including through our conference and our Slack workspace.
@@ -118,7 +118,7 @@ A few other members mentioned they read about the **replicability crisis** **in 
 Finally, one person mentioned the philosophical implication of **meta-analyses**.
 With SORTEE, we plan on engaging in advocacy work with stakeholders across the sector to reform the design of incentives and policies; we have the ambition to similarly inspire other fields to join the reform movement; and overall, we strive to increase the impact of research by making outputs open and reusable for all.
 
-### What open research practice did you adopt that you found most useful?
+## What open research practice did you adopt that you found most useful?
 
 The winning practice in terms of usefulness for the adoptees was **version control** (for code and sometimes data), for instance through Git and GitHub.
 Our members also praised the usefulness of the Open Science Framework (**OSF**) to share their research outputs.
@@ -126,7 +126,7 @@ Finally, some members highlighted some specific programming skills (e.g. **RMark
 
 With SORTEE's webinar and workshop series, we will strive to raise awareness and teach these skills that were found most useful!
 
-### If you had the power to change one thing in your field, what would it be?
+## If you had the power to change one thing in your field, what would it be?
 
 One member wished for **more and better statisticians** to be involved through the lifetime of projects, and another wished that journals across the board would implement **reporting guidelines for authors to share statistical information** so as to be reusable in secondary analyses such as evidence synthesis.
 
@@ -135,7 +135,7 @@ Members expressed their desire to perform **careful, nuanced research as opposed
 A shift towards publishing more **Registered Reports** could help researchers be rewarded for the robustness of the experimental design and quality of data.
 Several wished to further reform the publishing system, for instance using a GitHub-like system with community discussions, to **continuously track and log updates of research outputs** and document how results change as more data or better methods become available.
 
-### Which open research practice do you think deserves more attention?
+## Which open research practice do you think deserves more attention?
 
 There were mainly two categories of open research practices that were thought to deserve more attention.
 
@@ -146,7 +146,7 @@ There were mainly two categories of open research practices that were thought to
 
 Again, with SORTEE's webinar and workshop series, we will strive to raise awareness of these practices deserving of attention!
 
-### The most answered personal question was: Where were you born and raised?
+## The most answered personal question was: Where were you born and raised?
 
 This showcases some of the diversity of background within our community, an aspect we take pride in!
 
@@ -162,7 +162,7 @@ Find all our interviews at <https://www.sortee.org/tags/member-voices/>.
 
 ------------------------------------------------------------------------
 
-#### Acknowledgements 
+### Acknowledgements 
 
 *Summary blog writer:* Malika Ihle
 

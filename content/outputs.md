@@ -4,8 +4,6 @@ layout: page
 aliases: outputs
 ---
 
-# SORTEE Outputs
-
 ## Journal and Preprint publications 
 
 *Manuscripts related to past or current SORTEE hackathons or projects*:

@@ -16,7 +16,7 @@ title: "ECR Asks: Dr. Ed Ivimey-Cook"
 
 I would like to sincerely thank Ed for sharing his time, experience, and tips with me. This conversation was an insightful glimpse into the challenges and future of code review with valuable advice for open science focused ECRs.
 
-# Q&A
+## Q&A
 
 {{< figure src="/img/ed_ivimey-cook.jpg" width="200px" alt="headshot of Ed Ivimey-Cook">}} 
 
@@ -30,7 +30,7 @@ In this month's Q&A, I spoke with [Ed Ivimey-Cook](https://eivimeycook.github.io
 
 This interview has been edited for length and clarity.
 
-## Current State of Code Review
+### Current State of Code Review
 
 ECR: In your 2025 preprint ['From Policy to Practice: Progress towards Data- and Code-Sharing in Ecology and Evolution'](https://ecoevorxiv.org/repository/view/8417/), you found that about half of all Ecology and Evolution journals encouraged or mandated data and code sharing, with more than half requiring this to be available during peer review. While your results suggest this request is mostly adhered to by the authors, in your 2023 paper, ['Implementing code review in the scientific workflow: Insights from ecology and evolutionary biology'](https://onlinelibrary.wiley.com/doi/10.1111/jeb.14230), you point out that code review isn't actually part of the current peer review process... Do you have any insight into or stats on how often the code that is provided during peer review is actually being checked?
 
@@ -46,7 +46,7 @@ That being said, not everyone actually looks at this provided code and a review 
 
 The more journals that mandate data and code sharing for peer review, the more the opportunity will be there for peer reviewing code. Whether or not people always do it is a different question, but we hope that there will be a move towards it in future.
 
-## Improving Code Review
+### Improving Code Review
 
 ECR: While things are moving in the right direction, not all authors are making their code and data available. How do we change that? In your 'Policy to Practice' paper, you write that journals have significant power to contribute to the increased data and code sharing, but who else might be able to incentivise change?
 
@@ -74,7 +74,7 @@ EIC: That's a good idea, and there has been some work looking into this. [DataSe
 
 However, while I do think AI has its place, I'm quite reluctant to recommend it because whilst AI is very good at describing code, it still has its limitations. Currently, it doesn't really tell you why you're doing each section of the code and it can't necessarily link that code back to the manuscript's methods section. AI is becoming more powerful though, so while I do think there will always have to be a human involved to double-check everything, there will probably come a time when we have an AI that can match the code to the paper and run reproducibility tests.
 
-## Code Review for the ECR: Tips, Tricks, and Code Clubs
+### Code Review for the ECR: Tips, Tricks, and Code Clubs
 
 ECR: In your experience as a reviewer and Data Editor, would you have any unexpected hints and tips for ECRs hoping to ensure their code lives up to fully open and transparent standards? 
 

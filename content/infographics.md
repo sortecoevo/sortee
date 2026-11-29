@@ -10,7 +10,7 @@ This page hosts Open Science infographics created by SORTEE members.
 
 &nbsp;  
 
-### 2021   
+## 2021   
 
 &nbsp;  
 
@@ -18,7 +18,7 @@ As part of the SORTEE 2021 conference, we organised a hackathon event to collabo
 
 &nbsp;  
 
-### Infographic no. 1  
+## Infographic no. 1  
 
 {{< figure src="/img/sortee_infogr_01.png" alt="infographics_nr1" width="1200px" >}}
 
@@ -42,7 +42,7 @@ CRediT (in alphabetical order by family name):
 
 &nbsp;   
 
-### Infographic no. 2  
+## Infographic no. 2  
 
 {{< figure src="/img/sortee_infogr_02.png" alt="infographics_2" width="1200px" >}}
 
@@ -66,11 +66,11 @@ CRediT (in alphabetical order by family name):
 
 &nbsp;  
 
-### 2023   
+## 2023   
 
 &nbsp;  
 
-### Infographic no. 3  
+## Infographic no. 3  
 
 {{< figure src="/img/research_whale_infogr_03.png" alt="infographics_nr3" width="1200px" >}}
 

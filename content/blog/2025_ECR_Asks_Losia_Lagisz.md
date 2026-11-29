@@ -14,7 +14,7 @@ title: "ECR Asks: Dr. Malgorzata Lagisz"
 
 I extend my sincere thanks to Losia for taking the time to generously share her experience with me. I’m looking forward to applying everything I learnt from our conversation, and hope many ECRs will find her thoughts and guidance helpful.
 
-# Q\&A
+## Q\&A
 
 {{< figure src="/img/Losia_Lagisz.png" width="300px" alt="headshot of Malgorzata Lagisz">}}  
 
@@ -28,7 +28,7 @@ This interview has been edited for length and clarity.
 
 &nbsp;  
 
-## What is Systematic Evidence Synthesis, and how did you get started in this field?
+### What is Systematic Evidence Synthesis, and how did you get started in this field?
 
 ***ECR:** For those of us who perhaps aren't as familiar with the terms: What is the difference between a systematic review, a critical review, a meta-analysis, and a meta-review? The* TREE *paper refers to ‘systematic evidence syntheses’, but what does this mean exactly?*
 
@@ -40,7 +40,7 @@ This interview has been edited for length and clarity.
 
 &nbsp;  
 
-## What stages of systematic evidence synthesis can AI be useful for?
+### What stages of systematic evidence synthesis can AI be useful for?
 
 ***ECR:** When you begin a new systematic synthesis, at what point do you bring in the AI?*
 
@@ -56,7 +56,7 @@ For data extraction, I would say it's not quite there yet, because, especially i
 
 &nbsp;  
 
-## Red Flags in AI Systematic Synthesis Openness and Transparency
+### Red Flags in AI Systematic Synthesis Openness and Transparency
 
 ***ECR:** In the interest of transparent, open science, we need to report our use of AI in research, but how far do you go with that reporting? If you use ChatGPT as a sounding board for early ideas, or as a grammar-checker, does all of that need to be reported, or just for the big things?*
 
@@ -70,7 +70,7 @@ If the authors record their sources, assumptions, and data transformations,it gi
 
 &nbsp;  
 
-## ECRs and AI in Systematic Evidence Synthesis
+### ECRs and AI in Systematic Evidence Synthesis
 
 ***ECR:** The paper talks about how AI is here to stay and how it’s not a question of whether to use it, but* how*. To what extent does this perspective apply to ECRs, particularly PhD students who are still building and developing core research skills? Are there some skills that are best learnt by doing things manually?*
 

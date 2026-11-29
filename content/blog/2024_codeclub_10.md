@@ -22,7 +22,7 @@ To facilitate the production and reviewing of code,
 [Arthur Rodrigues](https://avrodrigues.github.io/) and [Natalie van Dis](https://scholar.google.com/citations?user=UTC6iJMAAAAJ&hl=nl&oi=ao) hosted the Code Club meetings of 
 October and November with a Hackathon aimed at Creating a Code Standard.  
 
-### What is a Code Standard and why do we need one?
+## What is a Code Standard and why do we need one?
 The Code Standard we are writing is a piece of code with accompanying metadata files 
 that implements the best Open, Reliable, and Transparent (ORT) coding practices 
 for the field of Ecology and Evolution. 
@@ -36,7 +36,7 @@ and easy way to implement ORT practices in your own code.**
 It’s just as if a colleague shares their code with you to show you how they 
 implement ORT coding practices!
 
-### Deciding what is perfect ORT code
+## Deciding what is perfect ORT code
 The goal is to make the Code Standard as perfectly Open, Reliable, and Transparent as possible. 
 But when is code perfectly ORT? 
 That’s what the Hackathon was all about: to decide as a community what we consider 
@@ -62,7 +62,7 @@ noting down their recommendations in the Hackathon’s [HackMD file.](https://ha
 They then implemented these recommendations by using git to edit the code in 
 [the CodeStandard Github repository.](https://github.com/SORTEE/CodeStandard)
 
-### Key ORT practices in the Ecology and Evolution field
+## Key ORT practices in the Ecology and Evolution field
 For each of the 4Rs of code review (Reported, Run, Reliable, Reproducible), 
 Hackathon participants identified ORT practices that make it as easy as possible 
 for someone else to understand, run, and reuse your code. 
@@ -86,7 +86,7 @@ For example, implement tests in your code checking that data wrangling steps hav
 
 &nbsp;
 
-### Code Standard expected to be finished end 2025
+## Code Standard expected to be finished end 2025
 Thanks to all the participants, 
 the Hackathon sessions were a great start to the writing of a Code Standard 
 for the field of Ecology and Evolution! 
@@ -94,7 +94,7 @@ We plan to finish writing the Code Standard in the coming year.
 Keep an eye on the [CodeStandard Github repo](https://github.com/SORTEE/CodeStandard) for more best ORT practices and how to implement them 
 in your own coding.
 
-### What's next
+## What's next
 The two Hackathon sessions this November and December were the last Code Club meetings of the year. 
 The Member Engagement Committee plans to start up the meetings again with a new Code Club Leader at the beginning of next year. 
 Keep an eye on [SORTEE’s social media channels](https://linktr.ee/sortecoevo) and [SORTEE’s Slack](https://sortee.org/join/) for the next Code Club meeting!
@@ -102,5 +102,5 @@ Keep an eye on [SORTEE’s social media channels](https://linktr.ee/sortecoevo) 
 You can check the [Code Club schedule here](https://docs.google.com/spreadsheets/d/1rOOOE7ghPduwtFftG0DJJf0DXVigAdcmQ0xdEwbKQXo/edit?usp=sharing) for upcoming meetings. 
 To receive calendar invites in your local time zone, [sign up here](https://forms.gle/yKrEm6xAKZtom5kt7).    
 
-### Suggest a topic
+## Suggest a topic
 To propose a Code Club meeting topic, please use [this form.](https://forms.gle/eZy81dUymiZNJetu8)

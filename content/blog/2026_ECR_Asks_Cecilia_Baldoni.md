@@ -14,7 +14,7 @@ title: "ECR Asks: Dr Cecilia Baldoni"
 
 I would like to thank Cecilia for her time, and the inspiring, passionate energy she brought to our conversation.
 
-# Q&A
+## Q&A
 
 {{< figure src="/img/BaldoniCecilia_Headshot.jpg" width="400px" alt="Headshot of Cecilia Baldoni">}}
 
@@ -24,7 +24,7 @@ For this edition of ‘ECR Asks’, I spoke with [Dr Cecilia Baldoni](https://ce
 
 This interview has been edited for length and clarity.
 
-## Engaging and Communicating with Scientists
+### Engaging and Communicating with Scientists
 
 ECR: *In which ways is community engagement with scientists different to engagement with, for example, the lay public?*
 
@@ -48,7 +48,7 @@ We could run into the issue where if everybody is responsible, nobody is, but, i
 
 Basically, if you want to make projects that last, the teams need to be bigger than just the people who founded them. You can’t always rely on the project founders because, at some point — hopefully — the project will outlast them. In the same way we at  SORTEE recommend researchers make their data robust and usable in 30 years, we should be designing our society to last.
 
-## The Turing Way
+### The Turing Way
 
 ECR: *On your website you reference your work on the Turing Way book. What is the Turing Way, what is the book, and how did you get involved?*
 

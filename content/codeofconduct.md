@@ -25,7 +25,7 @@ We try to cultivate a community with shared values, where people are comfortable
 Critical examination of beliefs and viewpoints does not, by itself, constitute hostile conduct or harassment. Similarly, use of sexual imagery or language in the context of a professional discussion might not constitute hostile conduct or harassment if it is necessary to the topic of discussion and presented respectfully.
 
 
-### Enforcement
+## Enforcement
 
 Participants who are asked to stop any harassing behavior are expected to comply immediately.
 
@@ -36,14 +36,14 @@ Event organizers may take action to redress anything designed to, or with the cl
 We expect participants to follow these rules at all events and event-related social activities and when conducting the business of the organization, including in person, on the organization’s Slack channel, and using the society or conference or meeting hashtag on Twitter.  
 
 
-### Reporting
+## Reporting
 
 If someone makes you or anyone else feel unsafe or unwelcome, or if you believe a harassment problem exists, please report it as soon as possible to any member of the SORTEE Board of Directors or event organizers. Alternatively, you may [report your concerns electronically](https://forms.gle/31LhHvGfu9bbUMa2A), with the option to remain anonymous.  
 
 All members of the Board of Directors and event organizers are required to pass along all reports to the SORTEE President (or if the President may have a conflict of interest, to at least 3 uninvolved members of the SORTEE Board of Directors).  
 
 
-### References  
+## References  
 
 This anti-harassment policy uses language and concepts adapted from the following sources:  
 

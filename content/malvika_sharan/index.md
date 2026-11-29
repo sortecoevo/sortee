@@ -26,6 +26,7 @@ She is a co-founder of Open Life Science, a mentoring and training programme tha
 
 
 &nbsp;
+
 --------------------------------------------------------------------------------------------------------------------
 
 {{< figure src="PLENARY1_SHARAN.png" width="600px" >}}

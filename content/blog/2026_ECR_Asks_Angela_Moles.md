@@ -14,7 +14,7 @@ title: "ECR Asks: Professor Angela Moles"
 
 I would like to thank Angela for her passion and generously sharing her time to speak with me on this topic.
 
-# Background
+## Background
 
 {{< figure src="/img/AngelaMoles_Headshot.jpg" width="400px" alt="Headshot of Anglea Moles">}}
 
@@ -28,9 +28,9 @@ Angela joined me on May 22th, 2026, to discuss her experiences with peer review 
 
 This interview has been edited for length and clarity.
 
-# Q&A
+## Q&A
 
-## Non-Contributors in peer review
+### Non-Contributors in peer review
 
 ECR: *In your opinion, what is the approximate proportion of reviewers to non-reviewers in the scientific peer review community, and why aren’t the free-riders peer reviewing — is it really just time constraints, or is there more to it?*
 
@@ -54,7 +54,7 @@ AM: The first thing I think about is expertise and whether I am qualified to pro
 
 At the end of the day, though, it doesn't really matter who you do the reviewing for as long as you are reviewing. The trick is to be contributing enough reviewing to cover what you're costing the system.
 
-## Changing the system
+### Changing the system
 
 ECR: *As you mention in your paper, other methods to change the peer review system have been proposed in the past but have never taken off. Could you tell me a little about those proposed systems?*
 
@@ -74,7 +74,7 @@ ECR: *Aside from increased credits to spend on papers, will there be any benefit
 
 AM: Currently there’s not only no benefits, it’s seen as a detractor. One of our co-authors reviews something like 100 papers a year. When he went up for promotion, somebody in the Chancellery said, “He's clearly being a chump. It’s a ridiculous strategy to be spending all of that time on reviewing; that counts against his promotion case, not towards.” We were so surprised by this perspective, but, at the same time, I see why they would say that. They, of course, want him to be publishing as many papers as humanly possible, which would mean doing no reviewing… But by having a person's review contributions visible and tracked, it changes that. Not only does it allow us to really see who the good players and the bad players are, but universities can then track that metric as a part of an individual’s measured academic output. It could even become part of university ranking systems, or grant selection criteria.
 
-## ECRs in peer review
+### ECRs in peer review
 
 ECR: *If professors don't have much time, but ECRs have more time, and benefit more from doing reviews, and are therefore doing more of the reviews… are the reviews being concentrated in a sub-pool of the scientific community?*
 

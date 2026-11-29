@@ -11,7 +11,7 @@ title: "Setting the record straight: how data and code transparency caught an er
 ---
 &nbsp;
 
-### "We were unable to reproduce your results, and I think the reason is that there is a bug in how you are calculating your correlation coefficients."
+## "We were unable to reproduce your results, and I think the reason is that there is a bug in how you are calculating your correlation coefficients."
 
 &nbsp;
 
@@ -35,7 +35,7 @@ Some things I learned that I want others to know from this (with apologies if yo
 
 &nbsp;
 
-#### Acknowledgements
+### Acknowledgements
 Thanks to my PhD advisor Adam Jones my post-doc mentor Suzy Renn for their support through the process, the Matt Dean Lab for bringing the error to my attention, and the editors at Evolution for their understanding and work in correcting the record.
 
 &nbsp;

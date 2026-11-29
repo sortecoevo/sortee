@@ -40,7 +40,7 @@ This page hosts a list of reading materials on the topics related to the goals o
 
 ## Academic reading (journal articles - ecology and evolution focus):    
 
-#### 2023   
+### 2023   
 
 * Ivimey-Cook, E. R., Pick, J. L., Bairos-Novak, K., Culina, A., Gould, E., Grainger, M., ... & Windecker, S. (2023). [Implementing Code Review in the Scientific Workflow: Insights from Ecology and Evolutionary Biology.](https://doi.org/10.32942/X2CG64) EcoEvoRxiv. _SORTEE conference product!_    
 
@@ -50,7 +50,7 @@ This page hosts a list of reading materials on the topics related to the goals o
 
 &nbsp;
 
-#### 2022   
+### 2022   
 
 * Gomes, D. G., Pottier, P., Crystal-Ornelas, R., Hudgins, E. J., Foroughirad, V., Sánchez-Reyes, L. L., ... & Gaynor, K. M. (2022). [Why don't we share data and code? Perceived barriers and benefits to public archiving practices.](https://doi.org/10.1098/rspb.2022.1113) Proceedings of the Royal Society B, 289(1987), 20221113. _SORTEE conference product!_   
 
@@ -58,7 +58,7 @@ This page hosts a list of reading materials on the topics related to the goals o
 
 &nbsp;
 
-#### 2021   
+### 2021   
 
 * Brlík V., Pipek P., Brandis K., Chernetsov N., Costa F.J.V., Herrera M. L.G., Kiat Y., Lanctot R.B., Marra P.P., Norris D.R., Nwaogu C.J., Quillfeldt P., Saalfeld S.T., Stricker C.A., Thomson R.L., Zhao T., Procházka P. (2021) The reuse of avian samples: opportunities, pitfalls, and a solution. Ibis. doi: 10.1111/ibi.12997   
 
@@ -90,7 +90,7 @@ This page hosts a list of reading materials on the topics related to the goals o
 
 &nbsp;
 
-#### 2020   
+### 2020   
 
 * Nilsen, EB, Bowler, DE, Linnell, JDC. 2020. [Exploratory and confirmatory research in the open science era.](https://doi.org/10.1111/1365-2664.13571) J Appl Ecol 57: 842– 847.   
 
@@ -98,7 +98,7 @@ This page hosts a list of reading materials on the topics related to the goals o
 
 &nbsp;
 
-#### 2019   
+### 2019   
 
 * Powers, S. M., and Hampton, S. E.. 2019. Open science, reproducibility, and transparency in ecology. Ecological Applications 29( 1):e01822. 10.1002/eap.1822    
 
@@ -108,7 +108,7 @@ This page hosts a list of reading materials on the topics related to the goals o
 
 &nbsp;
 
-#### 2018
+### 2018
 
 * Fraser, H., T. H. Parker, S. Nakagawa, A. Barnett, F. Fidler (2018) Questionable research practices in ecology and evolution. PLOS ONE, 13(7): e0200303. [doi:10.1371/journal.pone.0200303](https://doi.org/10.1371/journal.pone.0200303)    
 
@@ -116,7 +116,7 @@ This page hosts a list of reading materials on the topics related to the goals o
 
 &nbsp;
 
-#### 2017   
+### 2017   
 
 * Fidler, Fiona, Yung En Chee, Bonnie C. Wintle, Mark A. Burgman, Michael A. McCarthy, Ascelin Gordon (2017)  Metaresearch for evaluating reproducibility in ecology and evolution BioScience. 67: 282-289.  [doi:10.1093/biosci/biw159](https://doi.org/10.1093/biosci/biw159)    
 
@@ -128,7 +128,7 @@ This page hosts a list of reading materials on the topics related to the goals o
 
 &nbsp;
 
-#### 2016 and earlier
+### 2016 and earlier
 
 * Parker, Timothy H., Wolfgang Forstmeier, Julia Koricheva, Fiona Fidler, Jarrod D. Hadfield, Yung En Chee, Clint D. Kelly, Jessica Gurevitch, and Shinichi Nakagawa (2016) Transparency in ecology and evolution: real problems, real solutions. Trends in Ecology & Evolution 31: 711-19. [doi:10.1016/j.tree.2016.07.002](https://doi.org/10.1016/j.tree.2016.07.002)    
 

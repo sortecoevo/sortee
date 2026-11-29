@@ -11,7 +11,7 @@ title: Join Local Chapters
 
 {{< toc >}}
 
-# Canada Chapter
+## Canada Chapter
 
 As part of SORTEE’s efforts to grow a community-driven, grass-roots movement, we are launching a Canada Chapter. This chapter will focus on fostering discussion and collaboration around open, reliable, and transparent Ecology and Evolutionary biology research at a local scale by connecting Canada-based SORTEE members.
 
@@ -21,7 +21,7 @@ If you are based in Canada (or closely connected to the Canadian EcoEvo communit
 
 Please fill in the Expression of Interest form by clicking [here](https://forms.gle/J9xEwP4M832fDvrKA).
 
-# Brasil Chapter
+## Brasil Chapter
 
 **Junte-se ao #brazil-chapter no canal do Slack**
 Num esforço de crescer o movimento de base comunitária do SORTEE, esse ano estamos tentando algo novo e começamos nosso primeiro capítulo local. Esse será um exercício para tentar fomentar a discussão sobre Ecologia e Evolução Aberta, Confiável e Transparente numa escala local, entendendo os desafios locais, e aproveitando o que já está funcionando bem. Começamos com o Brasil, então se você é brasileiro ou simpatiza com a causa: Venha para o #brazil-chapter!

@@ -16,7 +16,7 @@ title: "ECR Asks: Professor Alex Holcombe"
 I would like to thank Alex for his in-depth answers to my many questions. This eye-opening conversation was an inspiring glimpse into the possible future of community-lead publication.
 
 
-# Q&A
+## Q&A
 
 {{< figure src="/img/AlexHolscombeHeadShot.png" width="400px" alt="headshot of Alex Holcombe">}}
 
@@ -29,7 +29,7 @@ For this edition of ‘ECR Asks’, I spoke with [Professor Alex Holcombe](https
 
 This interview has been edited for length and clarity.
 
-## The Existing System
+### The Existing System
 
 ECR: *Many researchers are frustrated by the high article processing charges. Why are these costs so high, and how did we arrive at such a dire situation?*
 
@@ -57,7 +57,7 @@ At the level of the individual researcher, most are not paying attention to the 
 
 In short, this is a collective action problem. It’s game theory. Currently we are incentivised to just work with the existing system because you can't change it independently, you can only change it when everyone agrees to change together. For so long, we have tried to change the existing system by forcing publishers to do something else, but they have many more lobbyists and lawyers than anyone else… Instead, we may just have to run around the old system entirely.
 
-## Unbundling of the Journals
+### Unbundling of the Journals
 
 ECR: *When I first learned about the current publishing system, I thought: “I'll simply just become an editor-in-chief, and I'll just change the system!” Obviously, however, everyone's had that idea already…*
 
@@ -93,7 +93,7 @@ To unbundle the journal publishing system we need dissemination — which we hav
 
 There have been more structured approaches too, though. In metascience, for example, there was no ‘Journal of Meta-science’ or equivalent, so we metascientists started [MetaROR](https://metaror.org/), which stands for Meta-research Open Review. We only take submissions of preprints. You provide a link to your preprint on the server, and we, just like a normal journal, ask various people to review it, and then we publish the reviews. For the curation (that is, collecting relevant articles together) aspect, we write an editorial summary of the reviews and why it's of interest. eLife has taken another approach. They were a traditional open-access journal but then they moved more to this publish, review, curate system. They use ranked adjectives to describe the research, for example, ‘groundbreaking’ or ‘landmark’. But this system is new and we’re still figuring out how to best do it.
 
-## Paying Peer Reviewers
+### Paying Peer Reviewers
 
 ECR: *An often-stated solution to the delays and overwhelm facing the peer review system would be to use some of the APC to pay peer reviewers for their time. Are there any hidden limitations that I'm not taking into account when I think that we should probably pay peer reviewers?*
 
@@ -102,7 +102,7 @@ AH: If you take the current system as a given, then yes, paying peer reviewers w
 
 However, this whole idea misses the bigger picture that there simply shouldn't be this much money in the system at all. My hope is that we switch to the shoestring system. So, no, there won’t be money to pay reviewers, but nor will there be any of the other costs.
 
-## ECRs Against APCs
+### ECRs Against APCs
 
 ECR: *As an ECR without a lot of money, when I'm choosing to publish my papers, I can either go open access and cough up my small amount of funding that I've been able to accrue or I can just go closed access and then put it on a preprint server. Is this an acceptable step-around? What else can we do to not become complicit in this system?*
 

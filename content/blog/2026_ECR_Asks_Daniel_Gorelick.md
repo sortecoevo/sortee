@@ -14,7 +14,7 @@ title: "ECR Asks: Associate Professor Daniel Gorelick"
 
 I would like to sincerely thank Dan for taking the time to express his perspective and passion for this complicated topic.
 
-# Background
+## Background
 
 {{< figure src="/img/DanielGorelick_Headshot.jpg" width="400px" alt="Headshot of Daniel Gorelick">}}
 
@@ -24,9 +24,9 @@ This month, I spoke with [Dr Daniel Gorelick](https://gorelicklab.org/team/danie
 
 This interview has been edited for length and clarity.
 
-# Q&A
+## Q&A
 
-## The quality argument
+### The quality argument
 
 *ECR: What is the problem with peer review that the ‘Fast & Fair’ reviewer payment model was trying to solve?*
 
@@ -55,7 +55,7 @@ A concrete peer review skills course for ECRs is something I’m working on deve
 
 I think we are the only people doing this. I’d love to be wrong though. If anyone is doing anything like this, I would love them to get in touch with me.
 
-## The fairness argument
+### The fairness argument
 
 *ECR: A perspective I’ve heard before is that while paying peer reviewers may be a “marginal improvement on the existing system” (interview with Professor Alex Holcombe), that it would be better to just take money out of the equation entirely and have everything be free. What is your perspective there?*
 
@@ -65,7 +65,7 @@ That isn’t what’s going on though. Many of the gatekeeper journals in my fie
 
 Sure, if you want to keep reviewing out of obligation or charity rather than for pay, that’s very admirable, and you can… just please, only review for journals that are rigorous, respectable, and nonprofit. Stop reviewing for free for for-profit journals. If we all stop, it will send a message that we’re not okay with it. We need to exert pressure on the system to create change.
 
-## Responding to common criticisms
+### Responding to common criticisms
 *ECR: For this section, I was just going to pose some of the common criticisms I have heard about paying peer reviewers, if that’s okay?*
 
 DG: Yes, sure, but I can summarise my answers to all your questions in the same way, which is: Most of the criticisms against paying peer reviewers are theoretical, and the empirical data that we have from our journal does not support these actually being problems. I don't really know what else to say. It's a little bit frustrating when people criticize us with these hypothetical challenges without looking at the actual data. Besides, if a problem does emerge, we will face it when we get there. We have really rigorous checks and balances in place so that we are never compromising, for example, rigor for speed. If we notice something going wrong and our review qualities drop, we will recalibrate.

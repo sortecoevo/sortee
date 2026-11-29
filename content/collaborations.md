@@ -4,8 +4,6 @@ layout: page
 aliases: collab
 ---
 
-# Collaborative projects 
-
 ## SORTEE hackathons and projects - what are they?
 
 *SORTEE hackathons are 1-2 hour virtual events held during annual SORTEE conferences. They usually facilitate group projects with well-defined goals, such as implementing advocacy actions, conceptualising or drafting documents, testing methods or software, etc. The list below presents descriptions of selected examples of past hackathons and related projects. If you would like to learn more, please contact the respective project leads (names provided below).*

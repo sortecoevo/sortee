@@ -16,17 +16,17 @@ On November 19th, 2025, members of the Executive Boards from the Society for Ope
 
 The meeting was co-organised by Alfredo Sánchez-Tójar (SORTEE) and Priya Silverstein (SIPS), and included presentations from both societies, an open Q&A, breakout sessions, and a discussion of next steps. What emerged was a clear sense of a shared purpose, differing and complementary strengths, and exciting possibilities for the future.
 
-# Common ground and shared challenges
+## Common ground and shared challenges
 
 - **Funding is a challenge**, but both societies are actively pursuing multiple strategies to support their initiatives (such as paid society membership, grants, and institutional partnerships).
 - **Member engagement varies** as SORTEE benefits from a particularly active volunteer base, while SIPS sees its strongest engagement around its in-person conference and resulting project-based collaborations.
 - **Conferences, whether in person or online, play a pivotal role** in maintaining momentum.
 
-# What can we learn from each other?
+## What can we learn from each other?
 
 Participants discussed many ways in which the two societies can learn from each other. For example, SIPS hosts a successful yearly **in-person conference**, and can provide support and advice if SORTEE wishes to trial this conference format. SORTEE generates numerous events (e.g., code clubs, webinars, workshops) through the **Education and Outreach Committee**. SIPS could consider creating a similar committee to improve its educational offering outside of conferences. Cross-pollination in educational resources and activities is currently being discussed. Stay tuned!
 
-# Key Takeaways
+## Key Takeaways
 
 SORTEE and SIPS face many of the same challenges, yet bring unique strengths. This first meeting confirmed that both communities have much to gain from continued collaboration and that cross-disciplinary partnerships can strengthen open and rigorous science across fields.
 

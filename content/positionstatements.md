@@ -8,11 +8,11 @@ description: Position Statements for Open, Reliable, and Transparent Ecology and
 title: Position Statements
 ---
 
-# SORTEE Position Statements
+## SORTEE Position Statements
 
 ---
 
-## SORTEE Position on Open Code in Ecology and Evolutionary Biology
+### SORTEE Position on Open Code in Ecology and Evolutionary Biology
 
 **Open Code** is the practice of publicly archiving analysis or software code in a manner that follows Findable, Accessible, Interoperable and Reusable (FAIR) guiding principles¹. Public archiving of code permits increased transparency of data processing and analysis, and facilitates computational reproducibility of research results.
 
@@ -24,7 +24,7 @@ This position is supported by evidence presented in Ivimey-Cook et al. (2026)¹.
 
 ---
 
-## SORTEE Position on Pre-registration and Registered Reports in Ecology and Evolutionary Biology
+### SORTEE Position on Pre-registration and Registered Reports in Ecology and Evolutionary Biology
 
 A **Pre-Registration** is a time-stamped, read-only research plan written prior to data collection and analysis¹. This practice aims to increase transparency in the research process and reduce Questionable Research Practices (QRPs) such as p-hacking, cherry-picking, and hypothesizing after the results are known (HARKing). Although pre-registration may not always prevent QRPs (for example, due to authors not disclosing deviations from their research plan), in general, it supports the replicability and reliability of research.
 

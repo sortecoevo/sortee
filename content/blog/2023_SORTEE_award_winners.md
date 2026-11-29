@@ -16,7 +16,7 @@ __Dominique Roche, SORTEE Past-President.__
 &nbsp;
 
 ## Birgit Szabo 
-#### PostDoc at University of Bern, Switzerland
+### PostDoc at University of Bern, Switzerland
 
 ![Birgit Szabo](/img/Birgit_Szabo.jpg)
 
@@ -39,7 +39,7 @@ In the future, I want to incorporate event more ORT practices in my workflow and
 &nbsp;
 
 ## Euan A Young 
-#### PhD candidate at the University of Groningen, Netherlands
+### PhD candidate at the University of Groningen, Netherlands
 
 ![Euan A Young](/img/Euan_Young.jpg)
 

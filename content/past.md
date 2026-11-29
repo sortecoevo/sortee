@@ -5,7 +5,7 @@ description: Past conferences by the Society for Open, Reliable, and Transparent
   Evolutionary biology (SORTEE)
 aliases: "past-us"
 ---
-# Past SORTEE conferences
+## Past SORTEE conferences
 
 <!-- It is possible to add borders and inside-cell padding to the table?-->
 
@@ -32,31 +32,31 @@ You can download our conference app at <https://github.com/SORTEE/Conference-app
 
 ---
 
-# Plenary Speakers at SORTEE conferences
+## Plenary Speakers at SORTEE conferences
 
 Recordings of all plenary talks are available on our [Youtube channel](https://www.youtube.com/channel/UClkqZ7VO08b6d-vpNFumNTA/playlists). Some recordings include captions in other languages. 
 
-## 2026 Conference
+### 2026 Conference
 
 - **Lauren Cadwallader**: Code Sharing in Practice: Lessons from Expanding a Publisher’s Policy
 - **Tatsuya Amano**: Is science open across languages?
 
-## 2025 Conference
+### 2025 Conference
 
 - **Israel Borokini**: Advancing ecology and evolutionary research in the Global South - African context ([slides](https://osf.io/j64kz))
 - **Simine Vazire**: Where are the Self-Correcting Mechanisms in Science? 
 
 
-## 2024 Conference
+### 2024 Conference
 
 - **Hu Chuan-Peng**: Promoting Open Science via Grassroots Networks in a Developing Country ([slides](https://osf.io/kfvxr/))
 - **Kate Laskowski**: What to Do When You Don’t Trust Your Data Anymore ([slides](https://osf.io/85bqk/))
 
-## 2023 Conference
+### 2023 Conference
 
 No plenary sessions were held at the SORTEE 2023 conference.
 
-## 2022 Conference
+### 2022 Conference
 
 - **Corina Logan**: How Peer Community in Registered Reports lets researchers take back control of the publishing process
 - **C. Thi Nguyen**: Transparency is Surveillance
@@ -64,7 +64,7 @@ No plenary sessions were held at the SORTEE 2023 conference.
 - **Tshiamo Motshegwa**: Developments in African Cyber-infrastructure to Support Open Science ([slides](https://osf.io/mhxn6/))
 - **Martin Westgate**: Twelve years of open science infrastructure: Lessons from the Atlas of Living Australia ([slides](https://osf.io/svrz3/))
 
-## 2021 Conference
+### 2021 Conference
 
 - **Michael Eisen**: Making open science work at the toxic intersection between the business of publishing and the business of science ([talk abstract and speaker bio]({{< ref "michael_eisen.md" >}}))
 - **Hannah Fraser**: TMeta-research from ecological and interdisciplinary perspectives ([slides](https://osf.io/b4v9t/), 

@@ -14,7 +14,7 @@ title: "ECR Asks: Dr Joel Pick"
 
 I would like to thank Joel for sharing his time and insights on such a large, complex, topic.
 
-# Q&A
+## Q&A
 
 {{< figure src="/img/JoelPick_Headshot.jpeg" width="400px" alt="Headshot of Timothy Clark">}}
 
@@ -26,8 +26,8 @@ Joel joined me on June 8th, 2026, to explain the importance of replication and h
 
 This interview has been edited for length and clarity.
 
-# Q&A
-## The Replication Crisis
+## Q&A
+### The Replication Crisis
 ECR: *For those of us new to research, would you be able to describe the replication crisis? What is the scale of this challenge in ecology and evolutionary biology?*
 
 JP: In short, much of the research currently in the literature doesn’t produce comparable results when we repeat the experiment. In ecology and evolution, it’s hard to know the scale of the issue because there are so few replication studies conducted in the first place with which to compare. Most of the research into the replication crisis comes from fields like psychology, cancer biology, and social sciences, where they've done large-scale replication projects, replicating hundreds of studies. In these fields, the take-away after replication is that nearly all of the effects reduce in size, and a lot go from being significant to non-significant. We have [all the signs](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13657) that would indicate there is a similar replication crisis within ecology.
@@ -44,7 +44,7 @@ As to whether replications are of less interest than novel research, I don’t t
 
 I don't think it's necessarily intrinsic that we see replication as low status. Instead, I think there has been a vicious cycle. Journals think replications are uninteresting so won’t publish them; journals aren’t publishing them so grants don’t fund them; grants aren’t funding them, so universities don’t support them; and then, because universities don’t support them, grants don’t fund them, and journals won’t publish them, researchers view them poorly. This perception is the major barrier.
 
-## What are replication studies
+### What are replication studies
 ECR: *Are we conducting replications to “catch” questionable research practices?*
 
 JP: No, conducting a replication is not about showing that the original finding was wrong, or anything like that. You’re simply asking, does this replicate? If you find consistent results or inconsistent results, either way, that’s important, and it doesn’t necessarily mean that the original study did anything “wrong”.
@@ -55,7 +55,7 @@ ECR: *Are we meant to be deeply reinvestigating the paper’s methodology, or as
 
 JP: Replication is about getting a new dataset on the same phenomenon and, with direct replication specifically, trying to get it collected the same way as the first one in order to directly compare them. For this, we do tend to assume that everything was fine with the original study. Obviously, save your time and don’t go out and replicate something you think there is a fundamental flaw with, though. That being said, in some cases, if you think there is a big flaw, then it could be interesting to repeat an experiment with methodological improvements and see what happens. 
 
-## ECRs and Incentivising Replications
+### ECRs and Incentivising Replications
 ECR: *How do you change the current negative perception of replication studies and encourage researchers to undertake more replication research?*
 
 JP: There is already, and will always be, a set of people (for example, those of us in SORTEE), who think all of this is very important and should be actioned right away. However, more broadly, academics are very busy, fighting their own fires, and often struggling to get their own research off the ground, without necessarily having the capacity to be up against these bigger structural challenges. They can be aware of the replication crisis but think: “I don’t know what you expect me to do about it? Unless you can give me a big pot of money, I need to get on with my own work.” There is a silent majority who don’t have the resources to fight the establishment and will go along with whatever is set as the status-quo. Which is why I think there needs to be incentivisation, and that it should be top-down.
@@ -72,7 +72,7 @@ It’s also just a very good way for new researchers to get first-hand experienc
 
 Besides, this is not an all or nothing. We're in science to find out new stuff, right? No one is suggesting that early researchers only do replication studies. Rather, it's just that it is very, very important to make sure the stuff that we have already “found out” is verifiable. There just needs to be a balance.
 
-# Resources
+## Resources
 To learn more, see Joel’s recent webinar, [What role do journals play in fighting the replication crisis?](https://www.youtube.com/watch?v=UATAR_MS66s).
 
 

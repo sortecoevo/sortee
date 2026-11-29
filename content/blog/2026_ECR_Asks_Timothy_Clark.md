@@ -14,7 +14,7 @@ title: "ECR Asks: Professor Timothy Clark"
 
 I would like to sincerely thank Tim for sharing his unique perspective on a controversial and often un-acknowledged element of science.
 
-# Q&A
+## Q&A
 
 {{< figure src="/img/TimothyClark_Headshot.PNG" width="400px" alt="Headshot of Timothy Clark">}}
 
@@ -25,7 +25,7 @@ For this edition of ‘ECR Asks’, I spoke with [Professor Timothy Clark](https
 This interview has been edited for length and clarity.
 
 
-## Data Fabrication: What, How, and Why?
+### Data Fabrication: What, How, and Why?
 
 ECR: *I have not really heard much discussion of data fabrication in science. Is it very rare, or just not talked about?*
 
@@ -51,7 +51,7 @@ The way science is conducted and reported hasn't really kept pace with modernisa
 
 But no matter how many incentives there might be, there’s no excuse. Cheating the system for your own benefit is just unfair to everybody else who's working very hard to accomplish their goals.
 
-## Whistleblowing 
+### Whistleblowing 
 ECR: *Throughout your career you have been involved in whistle-blowing multiple high-profile fraud cases. Can you tell me a little about the process of whistleblowing? What was your experience talking to the journal and university?*
 
 TC: In short, in my experience, whistleblowing is not fun, it's always full of frustration, and there’s no personal benefit to it whatsoever.
@@ -66,7 +66,7 @@ TC: My biggest regret about the whistleblowing that we've done is the negative r
 
 Scientists in general are seeing a decline in public trust, and that has come about partially from revelations of fraud in lots of different disciplines. It seems the approach a lot of scientists would advocate for is that we should be just keeping all of these things to ourselves, and not letting it get out to the public. But that’s such an odd way of going about things. When these fraud cases do ultimately get out to the public, any attempts from the scientific community to cover up the misconduct will be seen as much worse than if we were actively policing and regulating our own community. Whistleblowing is a lot harder than it should be, but when we do see outcomes, that's an indication that we are attempting to clean up our own mess and show integrity.
 
-## Stopping Fraud
+### Stopping Fraud
 ECR: *One of the differences your [replication study](https://www.nature.com/articles/s41586-019-1903-y) implemented was automated tracking of the fish behaviour as opposed to human observation, preventing the subjective bias of the researcher from influencing the data. Another recommendation has been to [film all experiments and upload the footage as the raw data associated with each publication](https://www.nature.com/articles/542139a) (rather than just the summarised observations). Do you have any other recommendations for how early career researchers can fool-proof their own work against mistakes and biases?*
 
 TC: With the ocean acidification replication paper, my original intention had been to blind everything but, since we were working with a small team at a small field station, that proved impossible. For example, the person running the experiments could hear the solenoid firing the CO<sub>2</sub>, which gave away that it was a CO<sub>2</sub> treatment group rather than a control. Instead, we decided we were just going to video everything. Being as transparent as possible is the best solution. If you have nothing to hide, then recording everything should be no problem.

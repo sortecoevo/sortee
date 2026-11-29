@@ -19,7 +19,7 @@ title: "SORTEE awards"
 
  
 
-# Current Awards 
+## Current Awards 
 
 We are pleased to share the **2026 SORTEE Commendation Award recipients** (listed in alphabetical order): Análises Ecológicas no R, BeeTree, Evolutionary Biology Crash Course, IAVS Open Data Index, Living Norway Open Science Training, *paleopal*, and *pastclim*. You can learn more about each project in the descriptions below.
 
@@ -76,11 +76,11 @@ The *paleopal* can be accessed at [https\://williamgearty.com/paleopal/](https:/
 
 *pastclim* website and documentation can be accessed at [https\://evolecolgroup.github.io/pastclim](https://evolecolgroup.github.io/pastclim). 
 
-## SORTEE Commendation Awards
+### SORTEE Commendation Awards
 
  
 
-### Award Description
+#### Award Description
 - The SORTEE Commendation Awards aim to highlight Projects that align with the aims and values of the society.
 - A Project is defined as any work that is an initiative benefiting the Eco-Evo community by fostering Open Science values or practices (e.g., journal clubs, workshops, seminar series, websites, repositories, tools, educational materials, public talks, podcasts, etc.).
 - Sharing open data and/or code alongside a publication or software output is strongly valued; however, the presence of these materials alone does not constitute a project aimed at fostering Open Science values or practices. This means that a single research article with shared data or code will not be considered unless it involves a sustained effort, resource, or activity designed to foster Open Science practices within the Eco-Evo community. Please see examples of successful project applications from 2025 on our website.
@@ -89,7 +89,7 @@ The *paleopal* can be accessed at [https\://williamgearty.com/paleopal/](https:/
 - We seek projects with broad and diverse types of impact (e.g., events or actions within a single institution, country or continent), as well as global (e.g., publicly accessible online events or resources). Citation counts will not be considered as a reliable evidence of impact. 
 - There is no limit on the number of SORTEE Commendation awards given by the society per year. Any nominated Projects meeting the eligibility criteria listed below will be considered for a Commendation award.
  
-### Eligibility
+#### Eligibility
 1.	Projects must contribute to fostering Open Science values or practices, such as transparency, robustness of research, or improvement of the scientific system/practice in general, going beyond simply implementing current practices or processes. Sharing data/code alongside a publication or software is not considered going beyond expected practices even if few people do it in a sub-field where it is  uncommon.
 2.	Projects should be related at least remotely to the fields of ecology and/or evolutionary biology or closely related fields with implications for ecology and/or evolutionary biology (e.g. systematics, paleontology, marine biology).
 3.	Evidence of the project has to be provided, e.g., through photographs, websites, teaching/outreach materials, screenshots of news or social posts, recommendation letters, repositories, or preprints.
@@ -97,7 +97,7 @@ The *paleopal* can be accessed at [https\://williamgearty.com/paleopal/](https:/
 5.	Current SORTEE Awards Committee members, SORTEE Awards DEI Representative, members of the Board of Directors and Officers (the [secretary, treasurer, past president, president, president-elect](https://sortee.org/people/)) are not eligible to nominate a Project, or be a member of a nominated Project. This means that projects where teams/contributors included these ineligible individuals are not eligible for the period these individuals are active in their SORTEE roles listed above. Such projects can be nominated when individuals in questions are no longer active in their SORTEE roles listed above.
 6.	Failure to acknowledge all project members/contributors by full name on the nomination form may render nomination ineligible. However, team members should have an opportunity to request not to share their name publicly on award announcement materials.
  
-### Nomination process
+#### Nomination process
 Project nominations can be submitted between April 1, 2026 and August 31, 2026 (23:59 UTC). This deadline ensures that the Awards Committee has sufficient time to review all nominations and obtain approval from the Board of Directors before the annual conference in October. Submissions received after August 31, 2026 (23:59 UTC) will not be considered in the current round and will be invited to re-nominate in the following cycle.
 Projects may be self-nominated by Project members, or nominated by individuals who were not Project members. The nominating person will serve as the contact for the nomination. The Awards Committee may reach out to them for any necessary clarifications and to communicate the outcome of the eligibility assessment. **Project nominations must be submitted through an online [SORTEE Project Award nomination form](https://forms.gle/38QFNJYcY2tLzaeD9)** and use a [nomination document template](https://docs.google.com/document/d/1nGX3E8hcjmxJh57jWmlIo8G66bPcnIjw/edit?usp=sharing&ouid=102029643229244298595&rtpof=true&sd=true). The SORTEE Project Award nomination form requires the following information:
 1.	Name of the nominated Project
@@ -110,7 +110,7 @@ Projects may be self-nominated by Project members, or nominated by individuals w
 ○	Short text (blurb) for SORTEE website and promotion (maximum 200 words). If selected, this text may be used by SORTEE on its website, social media platforms, and promotional materials (e.g., examples from 2025 award winners on the SORTEE website; see 'Past Awards' below). The text should be written in accessible language suitable for a broad audience.
 5.	Project image (e.g., project logo; is optional but strongly encouraged). If selected, this image may be used by SORTEE on its website, social media platforms, and promotional materials (e.g., see examples from 2025 award winners on the SORTEE website; see 'Past Awards' below).
  
-### Assessment process
+#### Assessment process
 - The SORTEE Awards Committee will assess whether applications meet the SORTEE Commendation Awards eligibility criteria in September, as listed above and following the protocol [available here](https://docs.google.com/document/d/1hrHMD1wGJrjjj6bjdGILcL-f5d4LtP4vobL_6YthZVU/edit?usp=sharing).
 - The SORTEE Awards Committee may contact the nominators for additional information or clarifications. The nominators will be given a reasonable period of two weeks to provide the requested information.
 - Eligible Projects will then be recommended by the SORTEE Awards Committee to the SORTEE Board of Directors who will vote on the final approval.
@@ -124,13 +124,13 @@ Projects may be self-nominated by Project members, or nominated by individuals w
 
  
 
-# Past Awards Winners
+## Past Awards Winners
 
-## **2025**
+### **2025**
 
 We are pleased to share the 2025 SORTEE Commendation Award recipients (listed in alphabetical order): EcoEvoApps, Flipping the Script, JuliaPhylo, MacaqueNet, MorphoBank, and the Virtual Australian Museum of Palaeontology (VAMP). You can learn more about each project in descriptions below.
 
-### **EcoEvoApps**
+#### **EcoEvoApps**
 
 **Website**: <https://ecoevoapps.gitlab.io/> 
 
@@ -138,7 +138,7 @@ We are pleased to share the 2025 SORTEE Commendation Award recipients (listed in
 
   
 
-### **Flipping the Script**
+#### **Flipping the Script**
 
 **Website**: Lessons are hosted openly on QUBESHub (<https://qubeshub.org>)
 
@@ -146,7 +146,7 @@ We are pleased to share the 2025 SORTEE Commendation Award recipients (listed in
 
   
 
-### **JuliaPhylo: a software ecosystem for phylogenetics in Julia**
+#### **JuliaPhylo: a software ecosystem for phylogenetics in Julia**
 
 
 ![](/img/award_juliaph.png)
@@ -158,7 +158,7 @@ We are pleased to share the 2025 SORTEE Commendation Award recipients (listed in
 
   
 
-### **MacaqueNet**
+#### **MacaqueNet**
 
 
 ![](/img/award_macaquenet.png)
@@ -173,7 +173,7 @@ We are pleased to share the 2025 SORTEE Commendation Award recipients (listed in
 
   
 
-### **MorphoBank**
+#### **MorphoBank**
 
 ![](/img/award_morphobank.png)
 
@@ -183,7 +183,7 @@ We are pleased to share the 2025 SORTEE Commendation Award recipients (listed in
 
   
 
-###  **Virtual Australian Museum of Palaeontology (VAMP)**
+####  **Virtual Australian Museum of Palaeontology (VAMP)**
 
 ![](/img/award_VAMP.png)
 **Website**: <https://sites.flinders.edu.au/vamp/> 
@@ -191,16 +191,16 @@ We are pleased to share the 2025 SORTEE Commendation Award recipients (listed in
 **About**: VAMP is an online, open access virtual museum dedicated to showcasing Australia's fossil heritage in 3 D. Through VAMP, researchers, educators and the general public can explore high resolution, interactive, downloadable 3D scans of fossil specimens, from some of the earliest complex life to Australia's iconic extinct megafauna. VAMP brings together fossils held in museum collections, many of which are rare or "type specimens" not usually accessible to the public. We are a collaboration led by early and mid career researchers at Flinders University in partnership with institutional partners South Australian Museum (SAM), Western Australian Museum (WAM), and Museum and Art Gallery of the Northern Territory (MAGNT) and others. Using modern scanning technologies (such as CT and micro CT scans, synchrotron/neutron tomography, photogrammetry, LiDAR, and surface scanning) , the project digitises fossils without damaging them. This approach allows detailed study of both external shapes and internal structure, enabling new kinds of research, outreach, teaching, and public engagement. From early Ediacaran life to Pleistocene megafauna, VAMP provides a window into 600 million years of Australian palaeontological heritage, Celebrating digital Australian fossils in 3D and providing a valuable resource for scientists, students, and curious minds alike.   
 
 
-## **2024**
+### **2024**
 
 In 2024, we focused on revising and improving the awards criteria and therefore did not present any awards that year. 
 
-## 2023
+### 2023
 
 **2023 Open Science Student Award**  
 ![Euan Angus Young](/img/EuanYoung.png)
 
-### *Name*: Euan Angus Young
+#### *Name*: Euan Angus Young
 
 *Pronouns*: he/him  
 *Affiliation*: University of Groningen, The Netherlands  
@@ -212,7 +212,7 @@ In 2024, we focused on revising and improving the awards criteria and therefore 
 **2023 Open Science Researcher Award**  
 ![Birgit Szabo](/img/BigitSzabo.png)
 
-### *Name*: Birgit Szabo
+#### *Name*: Birgit Szabo
 
 *Pronouns*: they/them  
 *Twitter*: \@birgit_szabo  
@@ -222,12 +222,12 @@ In 2024, we focused on revising and improving the awards criteria and therefore 
    
  
 
-## 2022
+### 2022
 
 **2022 Open Science in Practice PhD Student Award**  
 ![Patrice Pottier](/img/PatricePottier.png)
 
-### *Name*: Patrice Pottier
+#### *Name*: Patrice Pottier
 
 *Pronouns*: he/him/his  
 *Twitter*: \@PatriceEcoEvo  
@@ -240,7 +240,7 @@ In 2024, we focused on revising and improving the awards criteria and therefore 
 **2022 Open Science in Practice Postdoctoral Award**  
 ![Korryn Bodner](/img/KorrynBodner.png)
 
-### *Name*: Korryn Bodner
+#### *Name*: Korryn Bodner
 
 *Pronouns*: she/her/hers  
 *Affiliation*: Unity Health Toronto, Canada  
@@ -252,7 +252,7 @@ In 2024, we focused on revising and improving the awards criteria and therefore 
 **2022 Promotion of Open Science Award**  
 ![Silas Bossert](/img/SilasBossert.png)
 
-### *Name*: Silas Bossert
+#### *Name*: Silas Bossert
 
 *Affiliation*: Research Entomologist at Washington State University  
 *Profile*: I am an evolutionary biologist studying the phylogeny and evolutionary history of bees. I am fascinated by the parallel evolution of bees and plants over the past 125 million years and by the many ways bees live. Through the phylogenetic lens, I strive to understand the natural history of bee-plant interactions, their antiquity, and the evolution of parasitism in bees. We know of over 20,000 described species of bees and many more await to be discovered. \[from (and more at): <https://peerj.com/blog/post/115284886214/peerj-award-winners-sortee-2022/>\]
@@ -260,12 +260,12 @@ In 2024, we focused on revising and improving the awards criteria and therefore 
    
  
 
-## 2021
+### 2021
 
 **2021 Open Science in Practice Masters Student Award**  
 ![Shivani](/img/Shivani.png)
 
-### *Name*: Shivani
+#### *Name*: Shivani
 
 *Pronouns*: she/her/hers  
 *Affiliation*: University of Göttingen, Germany  
@@ -276,7 +276,7 @@ In 2024, we focused on revising and improving the awards criteria and therefore 
 **2021 Open Science in Practice PhD Student Award**  
 ![Nicole Torres-Tamayo](/img/NicoleTT.png)
 
-### *Name*: Nicole Torres-Tamayo
+#### *Name*: Nicole Torres-Tamayo
 
 *Pronouns*: she/her/hers  
 *Affiliation*: School of Life and Health Sciences, University of Roehampton, London, United Kingdom  
@@ -288,7 +288,7 @@ In 2024, we focused on revising and improving the awards criteria and therefore 
 **2021 Open Science in Practice Postdoctoral Award**  
 ![Benjamin H. Paffhausen](/img/Benjamin_H_Paffhausen.png)
 
-### *Name*: Benjamin H. Paffhausen
+#### *Name*: Benjamin H. Paffhausen
 
 *Affiliation*: Centre de Recherches sur la Cognition Animale, Centre de Biologie Intégrative (CBI), University of Toulouse, CNRS, UPS, Toulouse, France  
 *Profile*: I want to understand the social communication in the honey bees brain during waggle dance. I started when the open source microcontroller Arduino was becoming popular. The code copying mindset got me and I immediately understood that sharing openly is the only way forward. I investigated color vision in honey bees with an Arduino driven illumination arm. This gave us great data sets that were sufficiently repetitive to analyse across animals. I took the servo-motor library and wrote a bit of code for the machine to scan along. Inaccessible for me before open source, but with it: a joy. Later we put a bee on a quad-copter while we recorded brain activity to investigate the animal's navigation. The electrical engineers of reddit shared with me how to design the electronics board. Earlier I recorded bees' brain activity in their hive to investigate free and motivated social behaviour, impossible without the collaborative work that was done on the Raspberry Pi to monitor my bees. Those and other projects of mine focus on the peculiar behaviour of the honey bee and quickly accessing them by taking useful snippets from others. All works were acknowledged and given back.
@@ -299,9 +299,9 @@ In 2024, we focused on revising and improving the awards criteria and therefore 
 
  
 
-# Past Awards Descriptions
+## Past Awards Descriptions
 
-## 2023 Open Science Student and Open Science Researcher
+### 2023 Open Science Student and Open Science Researcher
 
 This award aims to recognize and reward researchers who have made consistent and long term contributions to open science in various forms including publications, preregistration, data or software sharing, and outreach (e.g. the presentation of seminars and workshops), benefitting broadly defined ecology and evolutionary biology.
 
@@ -316,7 +316,7 @@ Two separate awards were available in 2023: one for currently registered student
 
  
 
-## 2021 - 2022 Open Science in Promotion
+### 2021 - 2022 Open Science in Promotion
 
 This award aims to recognize and reward researchers who have made consistent and long term contributions to open science in various forms including publications, data sharing, and outreach (e.g. the presentation of seminars and workshops).
 
@@ -332,7 +332,7 @@ Two separate awards were available in 2022: one for early career (5 or fewer yea
 
  
 
-## 2021 - 2022 Open Science in Practice
+### 2021 - 2022 Open Science in Practice
 
 This award aims to recognize and reward researchers who have endeavoured to implement best practices in Open Science (OS) within their research workflow, thereby increasing the transparency and reproducibility of their research activities.
 
@@ -357,7 +357,7 @@ The criteria for judging submissions are based on [TOP journal guidelines](https
 
  
 
-# TOP Rubric for Publication Assessment
+## TOP Rubric for Publication Assessment
 
 *(1 point for each checkbox)*
 

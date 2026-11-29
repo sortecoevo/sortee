@@ -14,7 +14,7 @@ title: "ECR Asks: Dr Auriel Fournier"
 
 I would like to sincerely thank Auriel for her time and help making sense of this sensitive social problem.
 
-# Background
+## Background
 
 {{< figure src="/img/AurielFournier_Headshot.jpg" width="400px" alt="Headshot of Auriel Fournier">}}
 
@@ -24,9 +24,9 @@ For this month’s interview, I spoke with [Dr Auriel Fournier](https://aurielfo
 
 This interview has been edited for length and clarity.
 
-# Q&A
+## Q&A
 
-## A culture of volunteering
+### A culture of volunteering
 *ECR: The idea that unpaid opportunities present a “foot in the door” to future paid employment is the most common motivation for partaking in volunteer work. In your 2019 paper examining this assumption, however, you find it not to be the case… In fact, unpaid work was actually associated with lower earnings and decreased persistence in the STEM workforce. What’s going on here?*
 
 AF: The UK government collected the data in that paper as a part of bigger ongoing surveys and, from it, we have only limited ability to draw specific conclusions, but I think there are multiple contributing challenges. One of them is that many of these internships were never going to lead to work.
@@ -57,7 +57,7 @@ Ecologists may fall closer to school teachers than lawyers on that spectrum. We�
 
 AF: Yes and no. As a kid in middle and high school, I was able to do a lot of volunteering with a local bird observatory and I certainly did a ton of unpaid labor for all different kinds of projects there. My parents really didn't understand why I was so obsessed with birds, but they were willing to humor me and facilitated it. Once I got into college, however, I was able to get my foot in the door as a paid research assistant starting my very first semester of college, which I was then able to leverage into more paid positions throughout my undergraduate career.
 
-## Pivoting
+### Pivoting
 *ECR: So we have more graduates than there is paid work available for them?*
 
 AF: I think that's probably broadly true, and it’s especially so for the really popular fields within ecology. If you want to study dolphins, or sea turtles, or something considered super charismatic, I think that can be very hard. Getting to a lot of the really competitive, highly charismatic employment does require a path that often, unfortunately, does go through unpaid work. The problem with volunteering for the chance of working in these competitive positions though, is that there are just so few actual jobs at the end, you’re never guaranteed success. 
@@ -72,7 +72,7 @@ I spend a lot of time talking with students about pivoting and openness. “Okay
 
 There are a lot of different ways to contribute to caring about the environment,and not all of those have to be in your job. The world needs sustainability and climate-aware school teachers and bus drivers and office workers. I’ve worked with people over the years that have taken different career paths but continued their natural resource passion in their free time. Their career sustains them and gives them money and time that they can put back into the environment.
 
-## Public response
+### Public response
 *ECR: You mention on your [blog](https://aurielfournier.github.io/unpaid-intern/) that publishing these ideas around unpaid work being exploitative and inaccessible was met with a lot of push-back. Why?*
 
 AF: When [Alex Bond](https://alexanderbond.org/) and I started working on our original editorial, these ideas were controversial in a way I didn’t fully understand. At the time, Science Twitter was a really big and bustling place and Alex and I and many others had had a lot of public discussions about these topics there, so we knew that the editorial was going to upset some people. I wrote the piece when I was a PhD student, and we went back and forth on whether I should be the first or the second author, or even have my name on it at all.
