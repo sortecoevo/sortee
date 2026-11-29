@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="{{ .Site.LanguageCode }}">
 
+  {{/* Paginate before head.html so it can put the page number in the <title> */}}
+  {{ $paginator := .Paginate (where .Data.Pages "Type" "blog") }}
+  {{ .Store.Set "pageNumber" $paginator.PageNumber }}
+
   {{ partial "head.html" . }}
 
   <body>
@@ -22,7 +26,6 @@
 
                     <div class="col-md-9" id="blog-listing-medium">
 
-                        {{ $paginator := .Paginate (where .Data.Pages "Type" "blog") }}
                         {{ range $paginator.Pages }}
                         <section class="post">
                             <div class="row">
