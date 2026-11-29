@@ -26,7 +26,7 @@ title: Michael Eisen
 --------------------------------------------------------------------------------------------------------------------
 
 
-{{< figure src="PLENARY5_EISEN.png" width="600px" >}}
+{{< figure src="PLENARY5_EISEN.png" alt="Flyer for Michael Eisen's SORTEE 2021 plenary talk, “Making open science work at the toxic intersection between the business of publishing and the business of science”, with the speaker's photo and the abstract shown above" width="600px" >}}
 
 --------------------------------------------------------------------------------------------------------------------
 

@@ -24,7 +24,7 @@ As part of the SORTEE 2021 conference, we organised a hackathon event to collabo
 
 &nbsp;  
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5602106.svg)](https://doi.org/10.5281/zenodo.5602106)   
+[![DOI: 10.5281/zenodo.5602106](https://zenodo.org/badge/DOI/10.5281/zenodo.5602106.svg)](https://doi.org/10.5281/zenodo.5602106)   
 Files in other formats and resolution are available at [OSF](https://osf.io/w6xn9/files/osfstorage) and [Zenodo](https://zenodo.org/record/5602106#.YXiKtMZxWOw).    
 
 &nbsp;  
@@ -48,7 +48,7 @@ CRediT (in alphabetical order by family name):
 
 &nbsp;  
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5602116.svg)](https://doi.org/10.5281/zenodo.5602116)   
+[![DOI: 10.5281/zenodo.5602116](https://zenodo.org/badge/DOI/10.5281/zenodo.5602116.svg)](https://doi.org/10.5281/zenodo.5602116)   
 Files in other formats and resolution are available at  [OSF](https://osf.io/w6xn9/files/osfstorage) and [Zenodo](https://zenodo.org/record/5602116#.YXiNLsZxWOw).    
 
 &nbsp;   
@@ -78,7 +78,7 @@ CRediT (in alphabetical order by family name):
 Description: The research whale - from unacceptable science to ideal science - what is hidden and what is visible.   
 
 &nbsp; 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.7606737.svg)](https://doi.org/10.5281/zenodo.7606737)   
+[![DOI: 10.5281/zenodo.7606737](https://zenodo.org/badge/DOI/10.5281/zenodo.7606737.svg)](https://doi.org/10.5281/zenodo.7606737)   
 Files in other formats and resolution are available at [OSF](https://osf.io/p23h7) and [Zenodo](https://zenodo.org/record/7606737#.Y989quxBy84).    
 
 &nbsp;  

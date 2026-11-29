@@ -29,7 +29,7 @@ development of better theory and inference in the evolutionary sciences more bro
 --------------------------------------------------------------------------------------------------------------------
 
 
-{{< figure src="PLENARY4_MCELREATH.png" width="600px" >}}
+{{< figure src="PLENARY4_MCELREATH.png" alt="Flyer for Richard McElreath's SORTEE 2021 plenary talk, “Science is Like a Chicken Coop”, with the speaker's photo and the abstract shown above" width="600px" >}}
 
 --------------------------------------------------------------------------------------------------------------------
 

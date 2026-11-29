@@ -28,7 +28,7 @@ title: Michael Jennions
 --------------------------------------------------------------------------------------------------------------------
 
 
-{{< figure src="PLENARY3_JENNIONS.png" width="600px" >}}
+{{< figure src="PLENARY3_JENNIONS.png" alt="Flyer for Michael Jennions's SORTEE 2021 plenary talk, “A Drunkard's Walk: from negative results to reverse P-hacking”, with the speaker's photo and the abstract shown above" width="600px" >}}
 
 --------------------------------------------------------------------------------------------------------------------
 

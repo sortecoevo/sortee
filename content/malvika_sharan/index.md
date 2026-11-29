@@ -29,7 +29,7 @@ She is a co-founder of Open Life Science, a mentoring and training programme tha
 
 --------------------------------------------------------------------------------------------------------------------
 
-{{< figure src="PLENARY1_SHARAN.png" width="600px" >}}
+{{< figure src="PLENARY1_SHARAN.png" alt="Flyer for Malvika Sharan's SORTEE 2021 plenary talk, “The Turing Way Guide to Reproducible, Ethical and Collaborative Research”, with the speaker's photo and the abstract shown above" width="600px" >}}
 
 --------------------------------------------------------------------------------------------------------------------
 

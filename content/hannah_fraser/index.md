@@ -26,7 +26,7 @@ title: Hannah Fraser
 
 --------------------------------------------------------------------------------------------------------------------
 
-{{< figure src="PLENARY6_FRASER.png" width="600px" >}}
+{{< figure src="PLENARY6_FRASER.png" alt="Flyer for Hannah Fraser's SORTEE 2021 plenary talk, “Meta-research from ecological and interdisciplinary perspectives”, with the speaker's photo and the abstract shown above" width="600px" >}}
 
 --------------------------------------------------------------------------------------------------------------------
 

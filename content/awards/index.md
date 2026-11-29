@@ -149,7 +149,7 @@ We are pleased to share the 2025 SORTEE Commendation Award recipients (listed in
 #### **JuliaPhylo: a software ecosystem for phylogenetics in Julia**
 
 
-![](/img/award_juliaph.png)
+![JuliaPhylo logo](/img/award_juliaph.png)
 
 
 **Website**: <https://juliaphylo.github.io/JuliaPhyloWebsite/> 
@@ -161,7 +161,7 @@ We are pleased to share the 2025 SORTEE Commendation Award recipients (listed in
 #### **MacaqueNet**
 
 
-![](/img/award_macaquenet.png)
+![MacaqueNet logo](/img/award_macaquenet.png)
 
 **Website**: <https://macaquenet.github.io/>  
 
@@ -175,7 +175,7 @@ We are pleased to share the 2025 SORTEE Commendation Award recipients (listed in
 
 #### **MorphoBank**
 
-![](/img/award_morphobank.png)
+![MorphoBank logo](/img/award_morphobank.png)
 
 **Website**: <https://www.morphobank.org/> 
 
@@ -185,7 +185,7 @@ We are pleased to share the 2025 SORTEE Commendation Award recipients (listed in
 
 ####  **Virtual Australian Museum of Palaeontology (VAMP)**
 
-![](/img/award_VAMP.png)
+![Virtual Australian Museum of Palaeontology (VAMP) logo](/img/award_VAMP.png)
 **Website**: <https://sites.flinders.edu.au/vamp/> 
 
 **About**: VAMP is an online, open access virtual museum dedicated to showcasing Australia's fossil heritage in 3 D. Through VAMP, researchers, educators and the general public can explore high resolution, interactive, downloadable 3D scans of fossil specimens, from some of the earliest complex life to Australia's iconic extinct megafauna. VAMP brings together fossils held in museum collections, many of which are rare or "type specimens" not usually accessible to the public. We are a collaboration led by early and mid career researchers at Flinders University in partnership with institutional partners South Australian Museum (SAM), Western Australian Museum (WAM), and Museum and Art Gallery of the Northern Territory (MAGNT) and others. Using modern scanning technologies (such as CT and micro CT scans, synchrotron/neutron tomography, photogrammetry, LiDAR, and surface scanning) , the project digitises fossils without damaging them. This approach allows detailed study of both external shapes and internal structure, enabling new kinds of research, outreach, teaching, and public engagement. From early Ediacaran life to Pleistocene megafauna, VAMP provides a window into 600 million years of Australian palaeontological heritage, Celebrating digital Australian fossils in 3D and providing a valuable resource for scientists, students, and curious minds alike.   

@@ -28,7 +28,7 @@ title: Julia Stewart Lowndes
 --------------------------------------------------------------------------------------------------------------------
 
 
-{{< figure src="PLENARY2_STEWART-LOWNDES.png" width="600px" >}}
+{{< figure src="PLENARY2_STEWART-LOWNDES.png" alt="Flyer for Julia Stewart Lowndes's SORTEE 2021 plenary talk, “Openscapes: Better Science for Future Us”, with the speaker's photo and the abstract shown above" width="600px" >}}
 
 --------------------------------------------------------------------------------------------------------------------
 
