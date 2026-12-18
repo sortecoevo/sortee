@@ -44,6 +44,7 @@ editor_options:
 -   [2023 Annual Report](https://osf.io/5s2xc)  
 -   [2024 Annual Report](https://osf.io/gsw6x)
 -   [2025 Annual Report](https://osf.io/6yzxb/files/rzcbv)
+-   [2026 Annual Report](https://github.com/SORTEE/Annual-reports/blob/main/2026%20SORTEE%20Annual%20Report.pdf)
 
  
 
