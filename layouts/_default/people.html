@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.LanguageCode }}">
+<html lang="{{ .Site.Language.Locale }}">
 
 {{ partial "head.html" . }}
 
@@ -24,11 +24,11 @@
 
           <div class="col-md-9" id="blog-post">
 
-            {{ if or .Params.author .Params.date }}
+            {{ if or .Params.author .Date }}
             <p class="text-muted text-uppercase mb-small text-right">
               {{ if .Params.author }}{{ i18n "authorBy" }} <a href="#">{{ .Params.author }}</a>{{ end }}
-              {{ if and .Params.author .Params.date }} | {{ end }}
-              {{ if .Params.date }}{{ .Date.Format .Site.Params.date_format }}{{ end }}
+              {{ if and .Params.author .Date }} | {{ end }}
+              {{ if .Date }}{{ .Date.Format .Site.Params.date_format }}{{ end }}
             </p>
             {{ end }}
 
