@@ -39,7 +39,7 @@ _What's the last book that affected the way you currently think about things?_
 &nbsp;
 
 _Where to find you online?:_   
-[www.clark-lab.com](www.clark-lab.com)   
+[www.clark-lab.com](https://www.clark-lab.com)   
 &nbsp;
 &nbsp;
 

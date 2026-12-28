@@ -37,7 +37,7 @@ The last book that affected my thinking was "El poder curativo del ayuno [the he
 &nbsp;
 
 _Where to find you online?:_   
-[www.Miguelcamachosanchez.weebly.com](www.Miguelcamachosanchez.weebly.com)
-[www.github.com/csmiguel](www.github.com/csmiguel)
+[www.Miguelcamachosanchez.weebly.com](https://miguelcamachosanchez.weebly.com)
+[www.github.com/csmiguel](https://github.com/csmiguel)
 &nbsp;
 &nbsp;

@@ -63,7 +63,7 @@ I like heavy metal music and used to play guitar in a heavy metal band. Most peo
 &nbsp;
 
 _Where to find you online?:_   
-Website: [www.andrewaKadykalo.com](www.andrewaKadykalo.com)   
+Website: [www.andrewaKadykalo.com](https://www.andrewaKadykalo.com)   
 &nbsp;
 Twitter: [@andykadykalo](https://twitter.com/andykadykalo)
 &nbsp;

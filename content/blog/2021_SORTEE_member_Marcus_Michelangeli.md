@@ -37,7 +37,7 @@ Statistical rethinking. Everyone should consider using Bayesian principles when 
 &nbsp;
 
 _Where to find you online?:_   
-[www.marcusmichelangeli.com](www.marcusmichelangeli.com)   
+[www.marcusmichelangeli.com](https://www.marcusmichelangeli.com)   
 &nbsp;
 &nbsp;
 

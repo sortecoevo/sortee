@@ -15,7 +15,7 @@ title: "Debrief of SORTEE Code Club: Hacky Hour Code Review Exercise - Tuesday M
 
 *The Member Engagement Committee runs Code Club every third Tuesday of the month. Time can vary depending on the host and will be announced at least two weeks in advance on [SORTEE’s Slack](https://sortee.org/join). For more information, see [SORTEE’s Code Club page.](https://www.sortee.org/code_club/)*   
 
-In May’s Hacky Hour, we did a code review exercise using the [17-step checklist for Ecology and Evolution.](https://www.sortee.org/blog/2024/05/03/202404_code_club/) Participants reviewed each other’s code or that of already published papers and discussed what would constitute the “perfect” piece of Open, Reliable and Transparent (ORT) code.   
+In May’s Hacky Hour, we did a code review exercise using the [17-step checklist for Ecology and Evolution.](https://www.sortee.org/blog/2024/05/03/2024_codeclub_04/) Participants reviewed each other’s code or that of already published papers and discussed what would constitute the “perfect” piece of Open, Reliable and Transparent (ORT) code.   
 
 ## Request a code review on SORTEE’s GitHub
 For the code exercise, participants were split into pairs and exchanged their code with each other or they worked on an already published paper. We worked with a [HackMD](https://hackmd.io/@8fJ_d1O7Thq_0GNEZ0O-MA/H19cC3Nm0) file and submitted our code review request as an issue on [SORTEE’s Code Club GitHub.](https://github.com/SORTEE/peer-code-review/issues) Note that you can request a code review via this GitHub anytime, also outside of Coding Club hour! Join [SORTEE’s Slack channel](https://sortee.org/join) #code_club and request for your GitHub account to be added as a member.    

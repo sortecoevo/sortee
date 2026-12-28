@@ -22,7 +22,7 @@ Attendees were far from passive spectators — they participated in lively uncon
 
 [^1]: Unconferences are facilitated discussions about current or prospective research practices and tools that aim to improve the reliability, transparency and openness of science
 
-[^2]: Hackathons bring researchers together to produce some form of public output based on the participants’ collective work, such as producing a manual / guidelines / article, developing software, or creating a protocol. The time available during the conference usually isn’t enough to complete the project but allows teams to form and get work started. See examples at <https://sortee.org/collaborations/">
+[^2]: Hackathons bring researchers together to produce some form of public output based on the participants’ collective work, such as producing a manual / guidelines / article, developing software, or creating a protocol. The time available during the conference usually isn’t enough to complete the project but allows teams to form and get work started. See examples at <https://sortee.org/collaborations/>
 
 > “I really liked the different sessions and how they provided complementary insights on open science and reproducibility. I liked that I learned a lot, but also to see that some tools or practices that I use were adopted and validated by the wider community" A comment from an attendee of the SORTEE 2025 Conference. 
 

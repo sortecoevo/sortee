@@ -40,7 +40,7 @@ Emery discussed [RDataTracker](https://github.com/End-to-end-provenance/RDataTra
 
 ## Bill Michener
 
-Bill Michener is from [DataOne](https://www.dataone.org/), an organization that aims to create tools to support data replication. They have developed workflow software ([DMPtool.org](DMPtool.org)) that make it easier to collate metadata along with datafiles and analyses. The software links with Ecological Metadata, github, dryad and the Open Science Framework among other programs.
+Bill Michener is from [DataOne](https://www.dataone.org/), an organization that aims to create tools to support data replication. They have developed workflow software ([DMPtool.org](https://dmptool.org)) that make it easier to collate metadata along with datafiles and analyses. The software links with Ecological Metadata, github, dryad and the Open Science Framework among other programs.
 
  
 

@@ -15,7 +15,7 @@ banner: img/SORTEE_conference_logo.png
 
 Final post about the SORTEE 2025 conference! This week, we—the conference committee—are excited to share an overview of the inspiring hackathons[^1] and unconferences[^2] that took place during the event. Note that three hackathon projects are still open to new collaborators. Check out our [first blog post](https://sortee.org/blog/2025/11/12/2025_highlights_from_the_sortee_conference/) and [second blog post](https://sortee.org/blog/2025/12/01/2025-sortee-conference-sessions-1/) if you missed them for more insights about the event. 
 
-[^1]: Hackathons bring researchers together to produce some form of public output based on the participants’ collective work, such as producing a manual / guidelines / article, developing software, or creating a protocol. The time available during the conference usually isn’t enough to complete the project but allows teams to form and get work started. See examples at <https://sortee.org/collaborations/">
+[^1]: Hackathons bring researchers together to produce some form of public output based on the participants’ collective work, such as producing a manual / guidelines / article, developing software, or creating a protocol. The time available during the conference usually isn’t enough to complete the project but allows teams to form and get work started. See examples at <https://sortee.org/collaborations/>
 
 [^2]: Unconferences are facilitated discussions about current or prospective research practices and tools that aim to improve the reliability, transparency and openness of science
 
@@ -27,7 +27,7 @@ Everyone can promote SORTEE! During this conference hackathon, Natalie van Dis, 
 
 ➡️ Want to help promote SORTEE? You can dive into the hackathon activities by finding the [hackathon slides and templates on OSF](https://osf.io/f8e6c/) (for emails and social media messages), next to the hackathon output on how to pitch SORTEE to others. Also check out the LinkedIn video tutorial below. 
 
-<div align=”center”><iframe width="560" height="315" src="https://www.youtube.com/embed/Twa97HfiUdI?si=bvSzVUR1saZYILS0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+{{< youtube id="Twa97HfiUdI" title="LinkedIn video tutorial" >}}
 
 ### EcoEvo SORTEE ReproHack: Reproducibility Hackathon of Recent Research in Ecology & Evolution
 Can you really reproduce someone else’s results? It sounds simple until you try! Valentin Lucet and Alex Arkilanian introduced the key concepts and challenges when it comes to research reproducibility, and a tool to address it: ReproHack Hub. During a typical reprohack, participants attempt to reproduce published results using the associated data and code, then provide feedback to the authors (more information at <https://www.reprohack.org/>).

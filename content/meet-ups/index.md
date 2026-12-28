@@ -54,19 +54,19 @@ Meet-up hosts must agree to abide by [SORTEE’s Code of Conduct](https://www.so
 
 ## Photos from some SORTEE meet-ups and outreach events at in-person conferences 
 
-{{< figure src="img/ESEB-Aug2025.jpg" alt="About a dozen SORTEE members smiling around a long table at an outdoor café" width="300px" >}} <br> ESEB Barcelona (August 2025)
+{{< figure src="img/ESEB-Aug2025.jpg" alt="About a dozen SORTEE members smiling around a long table at an outdoor café" width="300px" >}} ESEB Barcelona (August 2025)
 
 &nbsp;
 
-{{< figure src="img/EOU-roundtable.jpg" alt="About a dozen SORTEE members chatting around a pub table after the round table" width="300px" >}} <br> EOU Wales (August 2025)
+{{< figure src="img/EOU-roundtable.jpg" alt="About a dozen SORTEE members chatting around a pub table after the round table" width="300px" >}} EOU Wales (August 2025)
 
 &nbsp;
 
-{{< figure src="img/AOS-Aug2025.jpg" alt="Selfie of about a dozen SORTEE members wearing conference badges, gathered around high tables with food and drinks in a bar" width="300px" >}} <br> AOS St. Louis (August 2025)
+{{< figure src="img/AOS-Aug2025.jpg" alt="Selfie of about a dozen SORTEE members wearing conference badges, gathered around high tables with food and drinks in a bar" width="300px" >}} AOS St. Louis (August 2025)
 
 &nbsp;
 
-{{< figure src="img/ESA-Aug2025.jpg" alt="Selfie of six SORTEE members around a table on a leafy outdoor patio" width="300px" >}} <br> ESA Baltimore (August 2025)
+{{< figure src="img/ESA-Aug2025.jpg" alt="Selfie of six SORTEE members around a table on a leafy outdoor patio" width="300px" >}} ESA Baltimore (August 2025)
 
 &nbsp;
 

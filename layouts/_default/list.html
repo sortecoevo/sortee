@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.LanguageCode }}">
+<html lang="{{ .Site.Language.Locale }}">
 
   {{/* Paginate before head.html so it can put the page number in the <title> */}}
   {{ $paginator := .Paginate (where .Data.Pages "Type" "blog") }}

@@ -1,7 +1,7 @@
 baseurl: "https://sortee.org"
 title: "SORTEE"
 theme: "hugo-universal-theme"
-languageCode: "en-us"
+locale: "en-us"
 defaultContentLanguage: "en"
 
 services:
@@ -221,6 +221,16 @@ Permalinks:
     blog: "/blog/:year/:month/:day/:contentbasename/"
 
 markup:
+  goldmark:
+    extensions:
+      # Underline with ++text++ and subscript with H~2~O.
+      # Strikethrough (~~text~~) must be off for subscript to work.
+      strikethrough: false
+      extras:
+        insert:
+          enable: true
+        subscript:
+          enable: true
   tableOfContents:
     endLevel: 3
     ordered: true

@@ -52,7 +52,7 @@ Selected past SORTEE hackathons, and related past and ongoing collaborative proj
 
 **Additional Work & Outcomes:** Hackathon participants were not expected to produce final publication-quality infographics. After the event, facilitators coordinated revisions and selected drafts for finalization. All contributors were asked to complete CRediT statements, which were made publicly available alongside the final infographics.
 
-**Outputs:** A set of infographics hosted on the [SORTEE website](%5Bhttps://www.sortee.org/infographics/).
+**Outputs:** A set of infographics hosted on the [SORTEE website](https://www.sortee.org/infographics/).
 
 ### **Short Title: Reproducibility of ecological results**
 
@@ -78,7 +78,7 @@ Selected past SORTEE hackathons, and related past and ongoing collaborative proj
 
 **Additional Work & Outcomes:** Participants had the opportunity to continue collaborating after the hackathon to further develop and promote the peer code review rubric.
 
-**Outputs:** A peer code review rubric [OSF Project Page](%5Bhttps://osf.io/kncw6/wiki/home/) and a blog post [SORTEE Blog](%5Bhttps://www.sortee.org/blog/2024/05/03/202404_code_club/).
+**Outputs:** A peer code review rubric [OSF Project Page](https://osf.io/kncw6/wiki/home/) and a blog post [SORTEE Blog](https://www.sortee.org/blog/2024/05/03/2024_codeclub_04/).
 
 ## 2022
 
@@ -190,13 +190,13 @@ Status: In Progress 
 
 **Type:** Resource Development
 
-**Purpose & Methods:** This hackathon aimed to collaboratively develop a Code Standard: a piece of code with accompanying metadata files that can be used as an accessible and easy way to implement Open, Reliable, and Transparent (ORT) practices in your own coding by example. The initiative started as part of [\*\*SORTEE's Code Club](%5Bhttps://www.sortee.org/code_club/)\*\*, focused on facilitating the production and reviewing of ORT code in ecology and evolution research. Before the hackathon, a poll was conducted to determine which coding languages to include. A GitHub repository was prepared with example R code from a published ecology/evolution study. During the hackathon, participants were divided into breakout rooms, each focusing on specific aspects of code review based on the 4R's of code review: Reported, Run, Reliable, Reproducible. Attendees worked together to refine the code and submit improvements via Git. The latest version of the curated ORT code, along with documentation of the curation process, is openly available on GitHub.
+**Purpose & Methods:** This hackathon aimed to collaboratively develop a Code Standard: a piece of code with accompanying metadata files that can be used as an accessible and easy way to implement Open, Reliable, and Transparent (ORT) practices in your own coding by example. The initiative started as part of [**SORTEE's Code Club**](https://www.sortee.org/code_club/), focused on facilitating the production and reviewing of ORT code in ecology and evolution research. Before the hackathon, a poll was conducted to determine which coding languages to include. A GitHub repository was prepared with example R code from a published ecology/evolution study. During the hackathon, participants were divided into breakout rooms, each focusing on specific aspects of code review based on the 4R's of code review: Reported, Run, Reliable, Reproducible. Attendees worked together to refine the code and submit improvements via Git. The latest version of the curated ORT code, along with documentation of the curation process, is openly available on GitHub.
 
 **Skills Required:** Participants needed a GitHub account and experience in coding for scientific analysis. The number of coding languages addressed depended on the available expertise and collected code examples, and ended up being one R script from a published paper.
 
 **Additional Work & Outcomes:** The project is ongoing, refining the ORT Code Standard further and expanding its accessibility. Once the Code Standard is finished and published on Github, we will write an accompanying paper to reach a wide audience of potential users for this resource in the fields of Ecology and Evolution.
 
-**Outputs:** GitHub Repository: [SORTEE Code Standard](%5Bhttps://github.com/SORTEE/CodeStandard) and a [blog post](%5Bhttps://www.sortee.org/blog/2024/12/09/202410_code_club/). Manuscript in preparation.
+**Outputs:** GitHub Repository: [SORTEE Code Standard](https://github.com/SORTEE/CodeStandard) and a [blog post](https://www.sortee.org/blog/2024/12/09/2024_codeclub_10/). Manuscript in preparation.
 
 ## Other year-round projects
 
@@ -208,7 +208,7 @@ Status: In Progress 
 
 **Type:** Resource Development; Year Started: 2024; Status: In Progress (writing)
 
-**Purpose & Methods:** "Position Statements" are short texts stating official SORTEE position on a given topic related to its mission and values. Accompanying "Explanation and Elaboration" documents are detailed descriptions of the relevant background and evidence. Position Statements will be hosted on the [SORTEE website](%5Bhttps://www.sortee.org/positionstatements/), while Explanation and Elaboration documents will be published on [EcoEvoRxiv](ecoevorxiv.org). This ongoing collaborative work is led by the members of the Advocacy Committee.
+**Purpose & Methods:** "Position Statements" are short texts stating official SORTEE position on a given topic related to its mission and values. Accompanying "Explanation and Elaboration" documents are detailed descriptions of the relevant background and evidence. Position Statements will be hosted on the [SORTEE website](https://www.sortee.org/positionstatements/), while Explanation and Elaboration documents will be published on [EcoEvoRxiv](https://ecoevorxiv.org). This ongoing collaborative work is led by the members of the Advocacy Committee.
 
 **Outputs:** SORTEE Position on Pre-registration and Registered Reports: Explanation and Elaboration (draft);  SORTEE Position on Open Code: Explanation and Elaboration (draft); SORTEE Position Statement: Open Access (draft)
 

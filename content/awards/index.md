@@ -231,7 +231,7 @@ In 2024, we focused on revising and improving the awards criteria and therefore 
 
 *Pronouns*: he/him/his  
 *Twitter*: \@PatriceEcoEvo  
-*Website*: [patricepottier.owlstown.net](patricepottier.owlstown.net)  
+*Website*: [patricepottier.owlstown.net](https://patricepottier.owlstown.net)  
 *Affiliation*: The University of New South Wales, Sydney, Australia  
 *Profile*: I am a Ph.D. Candidate in the Evolution & Ecology Research Centre at UNSW Sydney. While my interests are broad, I am primarily interested in the responses of animals to rapid environmental change. Particularly, I strive to understand what drives the variation in plasticity and adaptation to changing temperatures. My research is question-driven rather than organism-driven, and I enjoy working with a broad range of organisms. I use a combination of data synthesis, meta-analysis, and laboratory experiments to address my questions in various species. I am also an advocate for Open Science and a member of the board of directors of The Society for Open, Reproducible, and Transparent Ecology and Evolutionary Biology (SORTEE). Outside of academia, I love surfing, traveling, and eating all the vegan food the world has to offer. \[more at: <https://peerj.com/blog/post/115284886214/peerj-award-winners-sortee-2022/>\]
 
